@@ -16,97 +16,640 @@
           "mark": "Intro",
           "subtitle": "Piano / Guitar Intro",
           "bars": [
-            { "chords": [{ "beat": 0, "symbol": "C" }, { "beat": 2, "symbol": "G" }] },
-            { "chords": [{ "beat": 0, "symbol": "Am" }, { "beat": 2, "symbol": "F" }] },
-            { "chords": [{ "beat": 0, "symbol": "C" }, { "beat": 2, "symbol": "G" }] },
-            { "chords": [{ "beat": 0, "symbol": "F" }, { "beat": 2, "symbol": "C" }], "doubleBar": true }
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Am"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "F"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "C"
+                }
+              ],
+              "doubleBar": true
+            }
           ]
         },
         {
           "mark": "A",
           "subtitle": "Verse 1",
           "bars": [
-            { "chords": [{ "beat": 0, "symbol": "C" }, { "beat": 2, "symbol": "G" }] },
-            { "chords": [{ "beat": 0, "symbol": "Am" }, { "beat": 2, "symbol": "F" }] },
-            { "chords": [{ "beat": 0, "symbol": "C" }, { "beat": 2, "symbol": "G" }] },
-            { "chords": [{ "beat": 0, "symbol": "F" }, { "beat": 2, "symbol": "C" }] },
-            { "chords": [{ "beat": 0, "symbol": "C" }, { "beat": 2, "symbol": "G" }] },
-            { "chords": [{ "beat": 0, "symbol": "Am" }, { "beat": 2, "symbol": "F" }] },
-            { "chords": [{ "beat": 0, "symbol": "C" }, { "beat": 2, "symbol": "G" }] },
-            { "chords": [{ "beat": 0, "symbol": "F" }, { "beat": 2, "symbol": "C" }], "doubleBar": true }
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Am"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "F"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "C"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Am"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "F"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "C"
+                }
+              ],
+              "doubleBar": true
+            }
           ]
         },
         {
           "mark": "B",
           "subtitle": "Chorus 1",
           "bars": [
-            { "chords": [{ "beat": 0, "symbol": "Am" }, { "beat": 2, "symbol": "G" }] },
-            { "chords": [{ "beat": 0, "symbol": "F" }, { "beat": 2, "symbol": "C" }] },
-            { "chords": [{ "beat": 0, "symbol": "C" }, { "beat": 2, "symbol": "G" }] },
-            { "chords": [{ "beat": 0, "symbol": "F" }, { "beat": 2, "symbol": "C" }], "doubleBar": true }
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Am"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "C"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "C"
+                }
+              ],
+              "doubleBar": true
+            }
           ]
         },
         {
           "mark": "A'",
           "subtitle": "Verse 2",
           "bars": [
-            { "chords": [{ "beat": 0, "symbol": "C" }, { "beat": 2, "symbol": "G" }] },
-            { "chords": [{ "beat": 0, "symbol": "Am" }, { "beat": 2, "symbol": "F" }] },
-            { "chords": [{ "beat": 0, "symbol": "C" }, { "beat": 2, "symbol": "G" }] },
-            { "chords": [{ "beat": 0, "symbol": "F" }, { "beat": 2, "symbol": "C" }] },
-            { "chords": [{ "beat": 0, "symbol": "C" }, { "beat": 2, "symbol": "G" }] },
-            { "chords": [{ "beat": 0, "symbol": "Am" }, { "beat": 2, "symbol": "F" }] },
-            { "chords": [{ "beat": 0, "symbol": "C" }, { "beat": 2, "symbol": "G" }] },
-            { "chords": [{ "beat": 0, "symbol": "F" }, { "beat": 2, "symbol": "C" }], "doubleBar": true }
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Am"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "F"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "C"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Am"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "F"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "C"
+                }
+              ],
+              "doubleBar": true
+            }
           ]
         },
         {
           "mark": "B'",
           "subtitle": "Chorus 2",
           "bars": [
-            { "chords": [{ "beat": 0, "symbol": "Am" }, { "beat": 2, "symbol": "G" }] },
-            { "chords": [{ "beat": 0, "symbol": "F" }, { "beat": 2, "symbol": "C" }] },
-            { "chords": [{ "beat": 0, "symbol": "C" }, { "beat": 2, "symbol": "G" }] },
-            { "chords": [{ "beat": 0, "symbol": "F" }, { "beat": 2, "symbol": "C" }], "doubleBar": true }
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Am"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "C"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "C"
+                }
+              ],
+              "doubleBar": true
+            }
           ]
         },
         {
           "mark": "Interlude",
           "subtitle": "Instrumental Break & Guitar Solo",
           "bars": [
-            { "chords": [{ "beat": 0, "symbol": "F" }, { "beat": 2, "symbol": "Em" }] },
-            { "chords": [{ "beat": 0, "symbol": "Dm" }, { "beat": 2, "symbol": "C" }] },
-            { "chords": [{ "beat": 0, "symbol": "Bb" }, { "beat": 2, "symbol": "F" }] },
-            { "chords": [{ "beat": 0, "symbol": "G" }, { "beat": 2, "symbol": "C" }], "doubleBar": true },
-            { "chords": [{ "beat": 0, "symbol": "C" }, { "beat": 2, "symbol": "G" }], "repeatStart": true },
-            { "chords": [{ "beat": 0, "symbol": "Am" }, { "beat": 2, "symbol": "F" }] },
-            { "chords": [{ "beat": 0, "symbol": "C" }, { "beat": 2, "symbol": "G" }] },
-            { "chords": [{ "beat": 0, "symbol": "F" }, { "beat": 2, "symbol": "C" }], "repeatEnd": true, "repeatLabel": "x2" }
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "Em"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Dm"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "C"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Bb"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "F"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "C"
+                }
+              ],
+              "doubleBar": true
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "G"
+                }
+              ],
+              "repeatStart": true
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Am"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "F"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "C"
+                }
+              ],
+              "repeatEnd": true,
+              "repeatLabel": "x2"
+            }
           ]
         },
         {
           "mark": "A''",
           "subtitle": "Verse 3 & Final Chorus",
           "bars": [
-            { "chords": [{ "beat": 0, "symbol": "C" }, { "beat": 2, "symbol": "G" }] },
-            { "chords": [{ "beat": 0, "symbol": "Am" }, { "beat": 2, "symbol": "F" }] },
-            { "chords": [{ "beat": 0, "symbol": "C" }, { "beat": 2, "symbol": "G" }] },
-            { "chords": [{ "beat": 0, "symbol": "F" }, { "beat": 2, "symbol": "C" }] },
-            { "chords": [{ "beat": 0, "symbol": "Am" }, { "beat": 2, "symbol": "G" }] },
-            { "chords": [{ "beat": 0, "symbol": "F" }, { "beat": 2, "symbol": "C" }] },
-            { "chords": [{ "beat": 0, "symbol": "C" }, { "beat": 2, "symbol": "G" }] },
-            { "chords": [{ "beat": 0, "symbol": "F" }, { "beat": 2, "symbol": "C" }], "doubleBar": true }
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Am"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "F"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "C"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Am"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "C"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "C"
+                }
+              ],
+              "doubleBar": true
+            }
           ]
         },
         {
           "mark": "Outro",
           "subtitle": "Ending",
           "bars": [
-            { "chords": [{ "beat": 0, "symbol": "F" }, { "beat": 2, "symbol": "Em" }] },
-            { "chords": [{ "beat": 0, "symbol": "Dm" }, { "beat": 2, "symbol": "C" }] },
-            { "chords": [{ "beat": 0, "symbol": "Bb" }, { "beat": 2, "symbol": "F" }] },
-            { "chords": [{ "beat": 0, "symbol": "G" }] },
-            { "chords": [{ "beat": 0, "symbol": "C" }], "fermata": true, "finalBar": true }
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "Em"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Dm"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "C"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Bb"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "F"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                }
+              ],
+              "fermata": true,
+              "finalBar": true
+            }
           ]
         }
       ]
@@ -127,85 +670,442 @@
           "mark": "Intro",
           "subtitle": "Bass & Acoustic Groove",
           "bars": [
-            { "chords": [{ "beat": 0, "symbol": "A" }], "repeatStart": true },
-            { "chords": [{ "beat": 0, "symbol": "A" }] },
-            { "chords": [{ "beat": 0, "symbol": "F#m" }] },
-            { "chords": [{ "beat": 0, "symbol": "F#m" }] },
-            { "chords": [{ "beat": 0, "symbol": "D" }] },
-            { "chords": [{ "beat": 0, "symbol": "E" }] },
-            { "chords": [{ "beat": 0, "symbol": "A" }] },
-            { "chords": [{ "beat": 0, "symbol": "A" }], "repeatEnd": true, "repeatLabel": "x2" }
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "A"
+                }
+              ],
+              "repeatStart": true
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "A"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F#m"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F#m"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "D"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "E"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "A"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "A"
+                }
+              ],
+              "repeatEnd": true,
+              "repeatLabel": "x2"
+            }
           ]
         },
         {
           "mark": "A",
           "subtitle": "Verse 1",
           "bars": [
-            { "chords": [{ "beat": 0, "symbol": "A" }] },
-            { "chords": [{ "beat": 0, "symbol": "A" }] },
-            { "chords": [{ "beat": 0, "symbol": "F#m" }] },
-            { "chords": [{ "beat": 0, "symbol": "F#m" }] },
-            { "chords": [{ "beat": 0, "symbol": "D" }] },
-            { "chords": [{ "beat": 0, "symbol": "E" }] },
-            { "chords": [{ "beat": 0, "symbol": "A" }] },
-            { "chords": [{ "beat": 0, "symbol": "A" }], "doubleBar": true }
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "A"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "A"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F#m"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F#m"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "D"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "E"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "A"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "A"
+                }
+              ],
+              "doubleBar": true
+            }
           ]
         },
         {
           "mark": "B",
           "subtitle": "Chorus 1",
           "bars": [
-            { "chords": [{ "beat": 0, "symbol": "A" }] },
-            { "chords": [{ "beat": 0, "symbol": "A" }] },
-            { "chords": [{ "beat": 0, "symbol": "F#m" }] },
-            { "chords": [{ "beat": 0, "symbol": "F#m" }] },
-            { "chords": [{ "beat": 0, "symbol": "D" }] },
-            { "chords": [{ "beat": 0, "symbol": "E" }] },
-            { "chords": [{ "beat": 0, "symbol": "A" }] },
-            { "chords": [{ "beat": 0, "symbol": "A" }], "doubleBar": true }
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "A"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "A"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F#m"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F#m"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "D"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "E"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "A"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "A"
+                }
+              ],
+              "doubleBar": true
+            }
           ]
         },
         {
           "mark": "A'",
           "subtitle": "Verse 2 & Chorus 2",
           "bars": [
-            { "chords": [{ "beat": 0, "symbol": "A" }], "repeatStart": true },
-            { "chords": [{ "beat": 0, "symbol": "A" }] },
-            { "chords": [{ "beat": 0, "symbol": "F#m" }] },
-            { "chords": [{ "beat": 0, "symbol": "F#m" }] },
-            { "chords": [{ "beat": 0, "symbol": "D" }] },
-            { "chords": [{ "beat": 0, "symbol": "E" }] },
-            { "chords": [{ "beat": 0, "symbol": "A" }] },
-            { "chords": [{ "beat": 0, "symbol": "A" }], "repeatEnd": true, "repeatLabel": "x2" }
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "A"
+                }
+              ],
+              "repeatStart": true
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "A"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F#m"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F#m"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "D"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "E"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "A"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "A"
+                }
+              ],
+              "repeatEnd": true,
+              "repeatLabel": "x2"
+            }
           ]
         },
         {
           "mark": "Solo",
           "subtitle": "Strings / Guitar Solo",
           "bars": [
-            { "chords": [{ "beat": 0, "symbol": "A" }] },
-            { "chords": [{ "beat": 0, "symbol": "A" }] },
-            { "chords": [{ "beat": 0, "symbol": "F#m" }] },
-            { "chords": [{ "beat": 0, "symbol": "F#m" }] },
-            { "chords": [{ "beat": 0, "symbol": "D" }] },
-            { "chords": [{ "beat": 0, "symbol": "E" }] },
-            { "chords": [{ "beat": 0, "symbol": "A" }] },
-            { "chords": [{ "beat": 0, "symbol": "A" }], "doubleBar": true }
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "A"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "A"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F#m"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F#m"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "D"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "E"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "A"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "A"
+                }
+              ],
+              "doubleBar": true
+            }
           ]
         },
         {
           "mark": "Outro",
           "subtitle": "Final Chorus & Fade / Ending",
           "bars": [
-            { "chords": [{ "beat": 0, "symbol": "A" }], "repeatStart": true },
-            { "chords": [{ "beat": 0, "symbol": "A" }] },
-            { "chords": [{ "beat": 0, "symbol": "F#m" }] },
-            { "chords": [{ "beat": 0, "symbol": "F#m" }] },
-            { "chords": [{ "beat": 0, "symbol": "D" }] },
-            { "chords": [{ "beat": 0, "symbol": "E" }] },
-            { "chords": [{ "beat": 0, "symbol": "A" }] },
-            { "chords": [{ "beat": 0, "symbol": "A" }], "repeatEnd": true, "repeatLabel": "x2" },
-            { "chords": [{ "beat": 0, "symbol": "A" }], "fermata": true, "finalBar": true }
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "A"
+                }
+              ],
+              "repeatStart": true
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "A"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F#m"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F#m"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "D"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "E"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "A"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "A"
+                }
+              ],
+              "repeatEnd": true,
+              "repeatLabel": "x2"
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "A"
+                }
+              ],
+              "fermata": true,
+              "finalBar": true
+            }
           ]
         }
       ]
@@ -226,71 +1126,405 @@
           "mark": "Intro",
           "subtitle": "Clean Guitar Arpeggio",
           "bars": [
-            { "chords": [{ "beat": 0, "symbol": "C" }] },
-            { "chords": [{ "beat": 0, "symbol": "G" }] },
-            { "chords": [{ "beat": 0, "symbol": "Am" }] },
-            { "chords": [{ "beat": 0, "symbol": "Em" }] },
-            { "chords": [{ "beat": 0, "symbol": "F" }] },
-            { "chords": [{ "beat": 0, "symbol": "C" }] },
-            { "chords": [{ "beat": 0, "symbol": "F" }] },
-            { "chords": [{ "beat": 0, "symbol": "G" }], "doubleBar": true }
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Am"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Em"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ],
+              "doubleBar": true
+            }
           ]
         },
         {
           "mark": "A",
           "subtitle": "Verse 1",
           "bars": [
-            { "chords": [{ "beat": 0, "symbol": "C" }] },
-            { "chords": [{ "beat": 0, "symbol": "G" }] },
-            { "chords": [{ "beat": 0, "symbol": "Am" }] },
-            { "chords": [{ "beat": 0, "symbol": "Em" }] },
-            { "chords": [{ "beat": 0, "symbol": "F" }] },
-            { "chords": [{ "beat": 0, "symbol": "C" }] },
-            { "chords": [{ "beat": 0, "symbol": "Dm7" }] },
-            { "chords": [{ "beat": 0, "symbol": "G" }] },
-            { "chords": [{ "beat": 0, "symbol": "C" }] },
-            { "chords": [{ "beat": 0, "symbol": "G" }] },
-            { "chords": [{ "beat": 0, "symbol": "Am" }] },
-            { "chords": [{ "beat": 0, "symbol": "Em" }] },
-            { "chords": [{ "beat": 0, "symbol": "F" }] },
-            { "chords": [{ "beat": 0, "symbol": "G" }] },
-            { "chords": [{ "beat": 0, "symbol": "C" }] },
-            { "chords": [{ "beat": 0, "symbol": "C" }], "doubleBar": true }
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Am"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Em"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Dm7"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Am"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Em"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                }
+              ],
+              "doubleBar": true
+            }
           ]
         },
         {
           "mark": "B",
           "subtitle": "Chorus 1",
           "bars": [
-            { "chords": [{ "beat": 0, "symbol": "F" }] },
-            { "chords": [{ "beat": 0, "symbol": "G" }] },
-            { "chords": [{ "beat": 0, "symbol": "Em7" }] },
-            { "chords": [{ "beat": 0, "symbol": "Am" }] },
-            { "chords": [{ "beat": 0, "symbol": "Dm7" }] },
-            { "chords": [{ "beat": 0, "symbol": "G" }] },
-            { "chords": [{ "beat": 0, "symbol": "C" }] },
-            { "chords": [{ "beat": 0, "symbol": "C7" }] },
-            { "chords": [{ "beat": 0, "symbol": "F" }] },
-            { "chords": [{ "beat": 0, "symbol": "G" }] },
-            { "chords": [{ "beat": 0, "symbol": "Em7" }] },
-            { "chords": [{ "beat": 0, "symbol": "Am" }] },
-            { "chords": [{ "beat": 0, "symbol": "Dm7" }] },
-            { "chords": [{ "beat": 0, "symbol": "G" }] },
-            { "chords": [{ "beat": 0, "symbol": "C" }] },
-            { "chords": [{ "beat": 0, "symbol": "G" }], "doubleBar": true }
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Em7"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Am"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Dm7"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C7"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Em7"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Am"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Dm7"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ],
+              "doubleBar": true
+            }
           ]
         },
         {
           "mark": "Outro",
           "subtitle": "Ending Arpeggio",
           "bars": [
-            { "chords": [{ "beat": 0, "symbol": "C" }] },
-            { "chords": [{ "beat": 0, "symbol": "G" }] },
-            { "chords": [{ "beat": 0, "symbol": "Am" }] },
-            { "chords": [{ "beat": 0, "symbol": "Em" }] },
-            { "chords": [{ "beat": 0, "symbol": "F" }] },
-            { "chords": [{ "beat": 0, "symbol": "G" }] },
-            { "chords": [{ "beat": 0, "symbol": "C" }], "fermata": true, "finalBar": true }
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Am"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Em"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                }
+              ],
+              "fermata": true,
+              "finalBar": true
+            }
           ]
         }
       ]
@@ -311,49 +1545,230 @@
           "mark": "Intro",
           "subtitle": "Acoustic Strumming",
           "bars": [
-            { "chords": [{ "beat": 0, "symbol": "G" }, { "beat": 2, "symbol": "D" }] },
-            { "chords": [{ "beat": 0, "symbol": "Am7" }] },
-            { "chords": [{ "beat": 0, "symbol": "G" }, { "beat": 2, "symbol": "D" }] },
-            { "chords": [{ "beat": 0, "symbol": "C" }], "doubleBar": true }
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "D"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Am7"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "D"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                }
+              ],
+              "doubleBar": true
+            }
           ]
         },
         {
           "mark": "A",
           "subtitle": "Verse 1",
           "bars": [
-            { "chords": [{ "beat": 0, "symbol": "G" }, { "beat": 2, "symbol": "D" }], "repeatStart": true },
-            { "chords": [{ "beat": 0, "symbol": "Am7" }] },
-            { "chords": [{ "beat": 0, "symbol": "G" }, { "beat": 2, "symbol": "D" }] },
-            { "chords": [{ "beat": 0, "symbol": "C" }], "repeatEnd": true, "repeatLabel": "x2" }
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "D"
+                }
+              ],
+              "repeatStart": true
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Am7"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "D"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                }
+              ],
+              "repeatEnd": true,
+              "repeatLabel": "x2"
+            }
           ]
         },
         {
           "mark": "B",
           "subtitle": "Chorus 1",
           "bars": [
-            { "chords": [{ "beat": 0, "symbol": "G" }, { "beat": 2, "symbol": "D" }], "repeatStart": true },
-            { "chords": [{ "beat": 0, "symbol": "Am7" }] },
-            { "chords": [{ "beat": 0, "symbol": "G" }, { "beat": 2, "symbol": "D" }] },
-            { "chords": [{ "beat": 0, "symbol": "C" }], "repeatEnd": true, "repeatLabel": "x2" }
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "D"
+                }
+              ],
+              "repeatStart": true
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Am7"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "D"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                }
+              ],
+              "repeatEnd": true,
+              "repeatLabel": "x2"
+            }
           ]
         },
         {
           "mark": "A'",
           "subtitle": "Verse 2 & Final Chorus",
           "bars": [
-            { "chords": [{ "beat": 0, "symbol": "G" }, { "beat": 2, "symbol": "D" }], "repeatStart": true },
-            { "chords": [{ "beat": 0, "symbol": "Am7" }] },
-            { "chords": [{ "beat": 0, "symbol": "G" }, { "beat": 2, "symbol": "D" }] },
-            { "chords": [{ "beat": 0, "symbol": "C" }], "repeatEnd": true, "repeatLabel": "x4" }
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "D"
+                }
+              ],
+              "repeatStart": true
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Am7"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "D"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                }
+              ],
+              "repeatEnd": true,
+              "repeatLabel": "x4"
+            }
           ]
         },
         {
           "mark": "Outro",
           "subtitle": "Ending",
           "bars": [
-            { "chords": [{ "beat": 0, "symbol": "G" }, { "beat": 2, "symbol": "D" }] },
-            { "chords": [{ "beat": 0, "symbol": "C" }] },
-            { "chords": [{ "beat": 0, "symbol": "G" }], "fermata": true, "finalBar": true }
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "D"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ],
+              "fermata": true,
+              "finalBar": true
+            }
           ]
         }
       ]
@@ -374,81 +1789,3026 @@
           "mark": "Intro",
           "subtitle": "Acoustic Guitar",
           "bars": [
-            { "chords": [{ "beat": 0, "symbol": "A" }] },
-            { "chords": [{ "beat": 0, "symbol": "A" }] },
-            { "chords": [{ "beat": 0, "symbol": "A" }] },
-            { "chords": [{ "beat": 0, "symbol": "A" }], "doubleBar": true }
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "A"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "A"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "A"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "A"
+                }
+              ],
+              "doubleBar": true
+            }
           ]
         },
         {
           "mark": "A",
           "subtitle": "Verse 1",
           "bars": [
-            { "chords": [{ "beat": 0, "symbol": "A" }] },
-            { "chords": [{ "beat": 0, "symbol": "F#m" }] },
-            { "chords": [{ "beat": 0, "symbol": "E" }] },
-            { "chords": [{ "beat": 0, "symbol": "D" }, { "beat": 2, "symbol": "A" }] },
-            { "chords": [{ "beat": 0, "symbol": "A" }] },
-            { "chords": [{ "beat": 0, "symbol": "F#m" }] },
-            { "chords": [{ "beat": 0, "symbol": "E" }] },
-            { "chords": [{ "beat": 0, "symbol": "D" }, { "beat": 2, "symbol": "A" }], "doubleBar": true }
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "A"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F#m"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "E"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "D"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "A"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "A"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F#m"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "E"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "D"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "A"
+                }
+              ],
+              "doubleBar": true
+            }
           ]
         },
         {
           "mark": "B",
           "subtitle": "Chorus",
           "bars": [
-            { "chords": [{ "beat": 0, "symbol": "A" }] },
-            { "chords": [{ "beat": 0, "symbol": "E" }] },
-            { "chords": [{ "beat": 0, "symbol": "F#m" }] },
-            { "chords": [{ "beat": 0, "symbol": "D" }] },
-            { "chords": [{ "beat": 0, "symbol": "A" }] },
-            { "chords": [{ "beat": 0, "symbol": "E" }] },
-            { "chords": [{ "beat": 0, "symbol": "D" }] },
-            { "chords": [{ "beat": 0, "symbol": "A" }], "doubleBar": true }
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "A"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "E"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F#m"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "D"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "A"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "E"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "D"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "A"
+                }
+              ],
+              "doubleBar": true
+            }
           ]
         },
         {
           "mark": "C",
           "subtitle": "Bridge",
           "bars": [
-            { "chords": [{ "beat": 0, "symbol": "F#m" }, { "beat": 2, "symbol": "E" }] },
-            { "chords": [{ "beat": 0, "symbol": "A" }] },
-            { "chords": [{ "beat": 0, "symbol": "D" }, { "beat": 2, "symbol": "A" }] },
-            { "chords": [{ "beat": 0, "symbol": "E" }] },
-            { "chords": [{ "beat": 0, "symbol": "F#m" }, { "beat": 2, "symbol": "G" }] },
-            { "chords": [{ "beat": 0, "symbol": "D" }, { "beat": 2, "symbol": "A" }] },
-            { "chords": [{ "beat": 0, "symbol": "E" }] },
-            { "chords": [{ "beat": 0, "symbol": "E7" }], "doubleBar": true }
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F#m"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "E"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "A"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "D"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "A"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "E"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F#m"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "D"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "A"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "E"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "E7"
+                }
+              ],
+              "doubleBar": true
+            }
           ]
         },
         {
           "mark": "Outro",
           "subtitle": "Final Chorus & Ending",
           "bars": [
-            { "chords": [{ "beat": 0, "symbol": "A" }] },
-            { "chords": [{ "beat": 0, "symbol": "E" }] },
-            { "chords": [{ "beat": 0, "symbol": "F#m" }] },
-            { "chords": [{ "beat": 0, "symbol": "D" }] },
-            { "chords": [{ "beat": 0, "symbol": "A" }] },
-            { "chords": [{ "beat": 0, "symbol": "E" }] },
-            { "chords": [{ "beat": 0, "symbol": "D" }] },
-            { "chords": [{ "beat": 0, "symbol": "A" }], "fermata": true, "finalBar": true }
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "A"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "E"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F#m"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "D"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "A"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "E"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "D"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "A"
+                }
+              ],
+              "fermata": true,
+              "finalBar": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "oasis_wonderwall",
+      "title": "Wonderwall",
+      "artist": "Oasis",
+      "orig_key_pc": 6,
+      "key_label": "F#m / A Major (Capo 2 / Play Em7)",
+      "default_transpose": -2,
+      "capo_label": "Capo 2 (Play Em7-G-Dsus4-A7sus4)",
+      "bpm": 87,
+      "feel": "Britpop 16-Beat Strumming",
+      "practice_point": "小指・薬指を1〜2弦3フレットに固定したまま弾く定番の浮遊コードワークと16ビートストローク",
+      "sections": [
+        {
+          "mark": "Intro",
+          "subtitle": "Acoustic Strumming",
+          "bars": [
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F#m7"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "A"
+                }
+              ],
+              "repeatStart": true
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Esus4"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "B7sus4"
+                }
+              ],
+              "repeatEnd": true,
+              "repeatLabel": "x4"
+            }
+          ]
+        },
+        {
+          "mark": "A",
+          "subtitle": "Verse 1",
+          "bars": [
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F#m7"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "A"
+                }
+              ],
+              "repeatStart": true
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Esus4"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "B7sus4"
+                }
+              ],
+              "repeatEnd": true,
+              "repeatLabel": "x3"
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "D"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "E"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "B7sus4"
+                }
+              ],
+              "doubleBar": true
+            }
+          ]
+        },
+        {
+          "mark": "B",
+          "subtitle": "Pre-Chorus",
+          "bars": [
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "D"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "E"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F#m7"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "D"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "E"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F#m7"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "D"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "E"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "A"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "E/G#"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F#m7"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "E"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "B7sus4"
+                }
+              ],
+              "doubleBar": true
+            }
+          ]
+        },
+        {
+          "mark": "C",
+          "subtitle": "Chorus",
+          "bars": [
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "D"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "F#m7"
+                }
+              ],
+              "repeatStart": true
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "A"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "F#m7"
+                }
+              ],
+              "repeatEnd": true,
+              "repeatLabel": "x4"
+            }
+          ]
+        },
+        {
+          "mark": "Outro",
+          "subtitle": "Ending",
+          "bars": [
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "D"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "F#m7"
+                }
+              ],
+              "repeatStart": true
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "A"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "F#m7"
+                }
+              ],
+              "repeatEnd": true,
+              "repeatLabel": "x4"
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F#m7"
+                }
+              ],
+              "fermata": true,
+              "finalBar": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "eric_clapton_wonderful_tonight",
+      "title": "Wonderful Tonight",
+      "artist": "Eric Clapton",
+      "orig_key_pc": 7,
+      "key_label": "G Major",
+      "default_transpose": 0,
+      "capo_label": "Capo 0 (Open)",
+      "bpm": 95,
+      "feel": "Slow Rock Ballad",
+      "practice_point": "G-D/F#-C-Dの定番ベース下降進行と、ゆったりしたバラードの表現力",
+      "sections": [
+        {
+          "mark": "Intro",
+          "subtitle": "Lead Guitar & Clean Backing",
+          "bars": [
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ],
+              "repeatStart": true
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "D/F#"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "D"
+                }
+              ],
+              "repeatEnd": true,
+              "repeatLabel": "x2"
+            }
+          ]
+        },
+        {
+          "mark": "A",
+          "subtitle": "Verse 1",
+          "bars": [
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "D/F#"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "D"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "D/F#"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "D"
+                }
+              ],
+              "doubleBar": true
+            }
+          ]
+        },
+        {
+          "mark": "B",
+          "subtitle": "Chorus 1",
+          "bars": [
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "D"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "D/F#"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Em"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "D"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ],
+              "doubleBar": true
+            }
+          ]
+        },
+        {
+          "mark": "C",
+          "subtitle": "Bridge",
+          "bars": [
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "D"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "D/F#"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Em"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "D"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ],
+              "doubleBar": true
+            }
+          ]
+        },
+        {
+          "mark": "Outro",
+          "subtitle": "Guitar Solo & Ending",
+          "bars": [
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ],
+              "repeatStart": true
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "D/F#"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "D"
+                }
+              ],
+              "repeatEnd": true,
+              "repeatLabel": "x2"
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ],
+              "fermata": true,
+              "finalBar": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ccr_have_you_ever_seen_the_rain",
+      "title": "Have You Ever Seen the Rain",
+      "artist": "Creedence Clearwater Revival",
+      "orig_key_pc": 0,
+      "key_label": "C Major",
+      "default_transpose": 0,
+      "capo_label": "Capo 0 (Open)",
+      "bpm": 116,
+      "feel": "Country Rock 8-Beat",
+      "practice_point": "C-G-F-Amの開放的なアメリカンロック8ビートと、サビ前のベース下降（C-C/B-Am-Am/G）",
+      "sections": [
+        {
+          "mark": "Intro",
+          "subtitle": "Acoustic Strumming",
+          "bars": [
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Am"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                }
+              ],
+              "doubleBar": true
+            }
+          ]
+        },
+        {
+          "mark": "A",
+          "subtitle": "Verse 1",
+          "bars": [
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                }
+              ],
+              "doubleBar": true
+            }
+          ]
+        },
+        {
+          "mark": "B",
+          "subtitle": "Chorus",
+          "bars": [
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "C/B"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Am"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "Am/G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "C/B"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Am"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "Am/G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                }
+              ],
+              "doubleBar": true
+            }
+          ]
+        },
+        {
+          "mark": "Outro",
+          "subtitle": "Ending",
+          "bars": [
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                }
+              ],
+              "fermata": true,
+              "finalBar": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "john_lennon_imagine",
+      "title": "Imagine",
+      "artist": "John Lennon",
+      "orig_key_pc": 0,
+      "key_label": "C Major",
+      "default_transpose": 0,
+      "capo_label": "Capo 0 (Open)",
+      "bpm": 76,
+      "feel": "Slow Ballad",
+      "practice_point": "Cmaj7とFの美しい響き、ChorusのF-G-C-E7循環コードの練習",
+      "sections": [
+        {
+          "mark": "Intro",
+          "subtitle": "Piano / Clean Guitar",
+          "bars": [
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                },
+                {
+                  "beat": 3,
+                  "symbol": "Cmaj7"
+                }
+              ],
+              "repeatStart": true
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F"
+                }
+              ],
+              "repeatEnd": true,
+              "repeatLabel": "x2"
+            }
+          ]
+        },
+        {
+          "mark": "A",
+          "subtitle": "Verse",
+          "bars": [
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                },
+                {
+                  "beat": 3,
+                  "symbol": "Cmaj7"
+                }
+              ],
+              "repeatStart": true
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F"
+                }
+              ],
+              "repeatEnd": true,
+              "repeatLabel": "x6"
+            }
+          ]
+        },
+        {
+          "mark": "B",
+          "subtitle": "Pre-Chorus",
+          "bars": [
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "Am/E"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Dm"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "Dm/C"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G7"
+                }
+              ],
+              "doubleBar": true
+            }
+          ]
+        },
+        {
+          "mark": "C",
+          "subtitle": "Chorus",
+          "bars": [
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "G"
+                }
+              ],
+              "repeatStart": true
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "E7"
+                }
+              ],
+              "repeatEnd": true,
+              "repeatLabel": "x3"
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                }
+              ],
+              "doubleBar": true
+            }
+          ]
+        },
+        {
+          "mark": "Outro",
+          "subtitle": "Ending",
+          "bars": [
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                }
+              ],
+              "fermata": true,
+              "finalBar": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "green_day_good_riddance",
+      "title": "Good Riddance (Time of Your Life)",
+      "artist": "Green Day",
+      "orig_key_pc": 7,
+      "key_label": "G Major",
+      "default_transpose": 0,
+      "capo_label": "Capo 0 (Open)",
+      "bpm": 95,
+      "feel": "Acoustic Folk Punk",
+      "practice_point": "G-Cadd9-Dのアルペジオから力強いアコギストロークへのダイナミクス切替",
+      "sections": [
+        {
+          "mark": "Intro",
+          "subtitle": "Acoustic Arpeggio",
+          "bars": [
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ],
+              "repeatStart": true
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Cadd9"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "D"
+                }
+              ],
+              "repeatEnd": true,
+              "repeatLabel": "x2"
+            }
+          ]
+        },
+        {
+          "mark": "A",
+          "subtitle": "Verse",
+          "bars": [
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ],
+              "repeatStart": true
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Cadd9"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "D"
+                }
+              ],
+              "repeatEnd": true,
+              "repeatLabel": "x2"
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Em"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "D"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ],
+              "doubleBar": true
+            }
+          ]
+        },
+        {
+          "mark": "B",
+          "subtitle": "Chorus",
+          "bars": [
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Em"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Em"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Em"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "D"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ],
+              "doubleBar": true
+            }
+          ]
+        },
+        {
+          "mark": "Outro",
+          "subtitle": "Ending Arpeggio",
+          "bars": [
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Cadd9"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "D"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ],
+              "fermata": true,
+              "finalBar": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "elvis_cant_help_falling_in_love",
+      "title": "Can't Help Falling in Love",
+      "artist": "Elvis Presley",
+      "orig_key_pc": 2,
+      "key_label": "D Major (Capo 2 / Play C)",
+      "default_transpose": -2,
+      "capo_label": "Capo 2 (Play C)",
+      "bpm": 67,
+      "feel": "Slow Ballad Arpeggio",
+      "practice_point": "Capo 2での美しいアルペジオ練習と、BridgeのEm-B7切替",
+      "sections": [
+        {
+          "mark": "Intro",
+          "subtitle": "Slow Arpeggio",
+          "bars": [
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "D"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "A"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "D"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "A"
+                }
+              ],
+              "doubleBar": true
+            }
+          ]
+        },
+        {
+          "mark": "A",
+          "subtitle": "Verse",
+          "bars": [
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "D"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "F#m"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Bm"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "D"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "A"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "A"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Bm"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "D"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "A"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "D"
+                }
+              ],
+              "doubleBar": true
+            }
+          ]
+        },
+        {
+          "mark": "B",
+          "subtitle": "Bridge",
+          "bars": [
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F#m"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "C#7"
+                }
+              ],
+              "repeatStart": true
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F#m"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "C#7"
+                }
+              ],
+              "repeatEnd": true,
+              "repeatLabel": "x3"
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F#m"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "Bm"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "E7"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "A7"
+                }
+              ],
+              "doubleBar": true
+            }
+          ]
+        },
+        {
+          "mark": "Outro",
+          "subtitle": "Final Verse & Ending",
+          "bars": [
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "A"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Bm"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "D"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "A"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "D"
+                }
+              ],
+              "fermata": true,
+              "finalBar": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "eagles_hotel_california",
+      "title": "Hotel California",
+      "artist": "Eagles",
+      "orig_key_pc": 2,
+      "key_label": "Bm / D Major (Capo 2 / Play Am)",
+      "default_transpose": -2,
+      "capo_label": "Capo 2 (Play Am)",
+      "bpm": 74,
+      "feel": "Classic Rock Arpeggio",
+      "practice_point": "ロック史に残る8小節マイナー下降進行（Bm-F#-A-E-G-D-Em-F#）のアルペジオ",
+      "sections": [
+        {
+          "mark": "Intro",
+          "subtitle": "12-String Acoustic Arpeggio",
+          "bars": [
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Bm"
+                }
+              ],
+              "repeatStart": true
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F#"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "A"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "E"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "D"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Em"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F#"
+                }
+              ],
+              "repeatEnd": true,
+              "repeatLabel": "x2"
+            }
+          ]
+        },
+        {
+          "mark": "A",
+          "subtitle": "Verse",
+          "bars": [
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Bm"
+                }
+              ],
+              "repeatStart": true
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F#"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "A"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "E"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "D"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Em"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F#"
+                }
+              ],
+              "repeatEnd": true,
+              "repeatLabel": "x2"
+            }
+          ]
+        },
+        {
+          "mark": "B",
+          "subtitle": "Chorus",
+          "bars": [
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "D"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F#"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Bm"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "D"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Em"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F#"
+                }
+              ],
+              "doubleBar": true
+            }
+          ]
+        },
+        {
+          "mark": "Outro",
+          "subtitle": "Twin Guitar Solo",
+          "bars": [
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Bm"
+                }
+              ],
+              "repeatStart": true
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F#"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "A"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "E"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "D"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Em"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "F#"
+                }
+              ],
+              "repeatEnd": true,
+              "repeatLabel": "x4"
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Bm"
+                }
+              ],
+              "fermata": true,
+              "finalBar": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "pink_floyd_wish_you_were_here",
+      "title": "Wish You Were Here",
+      "artist": "Pink Floyd",
+      "orig_key_pc": 7,
+      "key_label": "G Major",
+      "default_transpose": 0,
+      "capo_label": "Capo 0 (Open)",
+      "bpm": 60,
+      "feel": "Acoustic Rock Ballad",
+      "practice_point": "Em7-G-A7sus4の伝説的アコギリフと、C-D-Am-Gの王道ストローク",
+      "sections": [
+        {
+          "mark": "Intro",
+          "subtitle": "Acoustic Riff",
+          "bars": [
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Em7"
+                }
+              ],
+              "repeatStart": true
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Em7"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Em7"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "A7sus4"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Em7"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "A7sus4"
+                }
+              ],
+              "repeatEnd": true,
+              "repeatLabel": "x2"
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ],
+              "doubleBar": true
+            }
+          ]
+        },
+        {
+          "mark": "A",
+          "subtitle": "Verse 1",
+          "bars": [
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "D"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Am"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "D"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Am"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ],
+              "doubleBar": true
+            }
+          ]
+        },
+        {
+          "mark": "A'",
+          "subtitle": "Verse 2",
+          "bars": [
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "D"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Am"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "D"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Am"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ],
+              "doubleBar": true
+            }
+          ]
+        },
+        {
+          "mark": "Outro",
+          "subtitle": "Acoustic Riff Fade",
+          "bars": [
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Em7"
+                }
+              ],
+              "repeatStart": true
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Em7"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "A7sus4"
+                }
+              ],
+              "repeatEnd": true,
+              "repeatLabel": "x2"
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ],
+              "fermata": true,
+              "finalBar": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "neil_young_heart_of_gold",
+      "title": "Heart of Gold",
+      "artist": "Neil Young",
+      "orig_key_pc": 7,
+      "key_label": "Em / G Major",
+      "default_transpose": 0,
+      "capo_label": "Capo 0 (Open)",
+      "bpm": 86,
+      "feel": "Folk Rock Strumming",
+      "practice_point": "Em-D-Emのベースハンマリングと、Em-C-D-Gの王道フォークストローク",
+      "sections": [
+        {
+          "mark": "Intro",
+          "subtitle": "Acoustic & Harmonica",
+          "bars": [
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Em"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "D"
+                }
+              ],
+              "repeatStart": true
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Em"
+                }
+              ],
+              "repeatEnd": true,
+              "repeatLabel": "x3"
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Em"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "C"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "D"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "G"
+                }
+              ],
+              "doubleBar": true
+            }
+          ]
+        },
+        {
+          "mark": "A",
+          "subtitle": "Verse",
+          "bars": [
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Em"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "C"
+                }
+              ],
+              "repeatStart": true
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "D"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "G"
+                }
+              ],
+              "repeatEnd": true,
+              "repeatLabel": "x3"
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Em"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "C"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ],
+              "doubleBar": true
+            }
+          ]
+        },
+        {
+          "mark": "Outro",
+          "subtitle": "Ending",
+          "bars": [
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Em"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "C"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "D"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Em"
+                }
+              ],
+              "fermata": true,
+              "finalBar": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "bob_marley_redemption_song",
+      "title": "Redemption Song",
+      "artist": "Bob Marley",
+      "orig_key_pc": 7,
+      "key_label": "G Major",
+      "default_transpose": 0,
+      "capo_label": "Capo 0 (Open)",
+      "bpm": 116,
+      "feel": "Acoustic Folk Ballad",
+      "practice_point": "単音イントロフレーズと、G-Em-C-G/B-Amの温かみのあるアコギ弾き語り進行",
+      "sections": [
+        {
+          "mark": "Intro",
+          "subtitle": "Acoustic Single-Note Riff",
+          "bars": [
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ],
+              "doubleBar": true
+            }
+          ]
+        },
+        {
+          "mark": "A",
+          "subtitle": "Verse",
+          "bars": [
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Em"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "G/B"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Am"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Em"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "D"
+                }
+              ],
+              "doubleBar": true
+            }
+          ]
+        },
+        {
+          "mark": "B",
+          "subtitle": "Chorus",
+          "bars": [
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "D"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "D"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Em"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "D"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "D"
+                }
+              ],
+              "doubleBar": true
+            }
+          ]
+        },
+        {
+          "mark": "Outro",
+          "subtitle": "Ending",
+          "bars": [
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "Em"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "C"
+                },
+                {
+                  "beat": 2,
+                  "symbol": "D"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "beat": 0,
+                  "symbol": "G"
+                }
+              ],
+              "fermata": true,
+              "finalBar": true
+            }
           ]
         }
       ]
     }
   ],
   "ufret_queue": [
-    { "title": "少年時代", "artist": "井上陽水", "slug": "inoue_shonen_jidai", "practice_point": "定番バラードの分数コードとアルペジオ練習" },
-    { "title": "マリーゴールド", "artist": "あいみょん", "slug": "aimyon_marigold", "practice_point": "Capo 2のカノン進行と16ビート混じりの軽快なストローク" },
-    { "title": "糸", "artist": "中島みゆき", "slug": "nakajima_ito", "practice_point": "Capo 3のゆったりバラードと下降ベースクリシェ" },
-    { "title": "乾杯", "artist": "長渕剛", "slug": "nagabuchi_kanpai", "practice_point": "フォークギターの基本ストロークとスリーフィンガー" },
-    { "title": "いとしのエリー", "artist": "サザンオールスターズ", "slug": "southern_itoshino_ellie", "practice_point": "美しいバラードのコードワークとセカンダリードミナント" },
-    { "title": "ルージュの伝言", "artist": "荒井由実", "slug": "yuming_rouge_no_dengon", "practice_point": "アップテンポなロックンロール8ビートストローク" },
-    { "title": "I LOVE YOU", "artist": "尾崎豊", "slug": "ozaki_i_love_you", "practice_point": "王道循環コード（I-VI-IV-V）のアルペジオ表現" },
-    { "title": "ひまわりの約束", "artist": "秦基博", "slug": "hata_himawari", "practice_point": "Capo 3の繊細なアルペジオとストロークの切り替え" },
-    { "title": "なごり雪", "artist": "イルカ", "slug": "iruka_nagoriyuki", "practice_point": "フォーク定番の3連・8ビートアルペジオ" },
-    { "title": "卒業写真", "artist": "荒井由実", "slug": "yuming_sotsugyo_shashin", "practice_point": "メジャー7thと分数コードを織り交ぜた名曲進行" }
+    {
+      "title": "少年時代",
+      "artist": "井上陽水",
+      "slug": "inoue_shonen_jidai",
+      "practice_point": "定番バラードの分数コードとアルペジオ練習"
+    },
+    {
+      "title": "マリーゴールド",
+      "artist": "あいみょん",
+      "slug": "aimyon_marigold",
+      "practice_point": "Capo 2のカノン進行と16ビート混じりの軽快なストローク"
+    },
+    {
+      "title": "糸",
+      "artist": "中島みゆき",
+      "slug": "nakajima_ito",
+      "practice_point": "Capo 3のゆったりバラードと下降ベースクリシェ"
+    },
+    {
+      "title": "乾杯",
+      "artist": "長渕剛",
+      "slug": "nagabuchi_kanpai",
+      "practice_point": "フォークギターの基本ストロークとスリーフィンガー"
+    },
+    {
+      "title": "いとしのエリー",
+      "artist": "サザンオールスターズ",
+      "slug": "southern_itoshino_ellie",
+      "practice_point": "美しいバラードのコードワークとセカンダリードミナント"
+    },
+    {
+      "title": "ルージュの伝言",
+      "artist": "荒井由実",
+      "slug": "yuming_rouge_no_dengon",
+      "practice_point": "アップテンポなロックンロール8ビートストローク"
+    },
+    {
+      "title": "I LOVE YOU",
+      "artist": "尾崎豊",
+      "slug": "ozaki_i_love_you",
+      "practice_point": "王道循環コード（I-VI-IV-V）のアルペジオ表現"
+    },
+    {
+      "title": "ひまわりの約束",
+      "artist": "秦基博",
+      "slug": "hata_himawari",
+      "practice_point": "Capo 3の繊細なアルペジオとストロークの切り替え"
+    },
+    {
+      "title": "なごり雪",
+      "artist": "イルカ",
+      "slug": "iruka_nagoriyuki",
+      "practice_point": "フォーク定番の3連・8ビートアルペジオ"
+    },
+    {
+      "title": "卒業写真",
+      "artist": "荒井由実",
+      "slug": "yuming_sotsugyo_shashin",
+      "practice_point": "メジャー7thと分数コードを織り交ぜた名曲進行"
+    }
   ]
 }
