@@ -1,0 +1,454 @@
+{
+  "songs": [
+    {
+      "slug": "beatles_let_it_be",
+      "title": "Let It Be",
+      "artist": "The Beatles",
+      "orig_key_pc": 0,
+      "key_label": "C Major",
+      "default_transpose": 0,
+      "capo_label": "Capo 0 (Open)",
+      "bpm": 72,
+      "feel": "Slow Rock Ballad",
+      "practice_point": "世界一有名な王道4コード進行（C-G-Am-F）と下降ベースライン（F-Em-Dm-C）",
+      "sections": [
+        {
+          "mark": "Intro",
+          "subtitle": "Piano / Guitar Intro",
+          "bars": [
+            { "chords": [{ "beat": 0, "symbol": "C" }, { "beat": 2, "symbol": "G" }] },
+            { "chords": [{ "beat": 0, "symbol": "Am" }, { "beat": 2, "symbol": "F" }] },
+            { "chords": [{ "beat": 0, "symbol": "C" }, { "beat": 2, "symbol": "G" }] },
+            { "chords": [{ "beat": 0, "symbol": "F" }, { "beat": 2, "symbol": "C" }], "doubleBar": true }
+          ]
+        },
+        {
+          "mark": "A",
+          "subtitle": "Verse 1",
+          "bars": [
+            { "chords": [{ "beat": 0, "symbol": "C" }, { "beat": 2, "symbol": "G" }] },
+            { "chords": [{ "beat": 0, "symbol": "Am" }, { "beat": 2, "symbol": "F" }] },
+            { "chords": [{ "beat": 0, "symbol": "C" }, { "beat": 2, "symbol": "G" }] },
+            { "chords": [{ "beat": 0, "symbol": "F" }, { "beat": 2, "symbol": "C" }] },
+            { "chords": [{ "beat": 0, "symbol": "C" }, { "beat": 2, "symbol": "G" }] },
+            { "chords": [{ "beat": 0, "symbol": "Am" }, { "beat": 2, "symbol": "F" }] },
+            { "chords": [{ "beat": 0, "symbol": "C" }, { "beat": 2, "symbol": "G" }] },
+            { "chords": [{ "beat": 0, "symbol": "F" }, { "beat": 2, "symbol": "C" }], "doubleBar": true }
+          ]
+        },
+        {
+          "mark": "B",
+          "subtitle": "Chorus 1",
+          "bars": [
+            { "chords": [{ "beat": 0, "symbol": "Am" }, { "beat": 2, "symbol": "G" }] },
+            { "chords": [{ "beat": 0, "symbol": "F" }, { "beat": 2, "symbol": "C" }] },
+            { "chords": [{ "beat": 0, "symbol": "C" }, { "beat": 2, "symbol": "G" }] },
+            { "chords": [{ "beat": 0, "symbol": "F" }, { "beat": 2, "symbol": "C" }], "doubleBar": true }
+          ]
+        },
+        {
+          "mark": "A'",
+          "subtitle": "Verse 2",
+          "bars": [
+            { "chords": [{ "beat": 0, "symbol": "C" }, { "beat": 2, "symbol": "G" }] },
+            { "chords": [{ "beat": 0, "symbol": "Am" }, { "beat": 2, "symbol": "F" }] },
+            { "chords": [{ "beat": 0, "symbol": "C" }, { "beat": 2, "symbol": "G" }] },
+            { "chords": [{ "beat": 0, "symbol": "F" }, { "beat": 2, "symbol": "C" }] },
+            { "chords": [{ "beat": 0, "symbol": "C" }, { "beat": 2, "symbol": "G" }] },
+            { "chords": [{ "beat": 0, "symbol": "Am" }, { "beat": 2, "symbol": "F" }] },
+            { "chords": [{ "beat": 0, "symbol": "C" }, { "beat": 2, "symbol": "G" }] },
+            { "chords": [{ "beat": 0, "symbol": "F" }, { "beat": 2, "symbol": "C" }], "doubleBar": true }
+          ]
+        },
+        {
+          "mark": "B'",
+          "subtitle": "Chorus 2",
+          "bars": [
+            { "chords": [{ "beat": 0, "symbol": "Am" }, { "beat": 2, "symbol": "G" }] },
+            { "chords": [{ "beat": 0, "symbol": "F" }, { "beat": 2, "symbol": "C" }] },
+            { "chords": [{ "beat": 0, "symbol": "C" }, { "beat": 2, "symbol": "G" }] },
+            { "chords": [{ "beat": 0, "symbol": "F" }, { "beat": 2, "symbol": "C" }], "doubleBar": true }
+          ]
+        },
+        {
+          "mark": "Interlude",
+          "subtitle": "Instrumental Break & Guitar Solo",
+          "bars": [
+            { "chords": [{ "beat": 0, "symbol": "F" }, { "beat": 2, "symbol": "Em" }] },
+            { "chords": [{ "beat": 0, "symbol": "Dm" }, { "beat": 2, "symbol": "C" }] },
+            { "chords": [{ "beat": 0, "symbol": "Bb" }, { "beat": 2, "symbol": "F" }] },
+            { "chords": [{ "beat": 0, "symbol": "G" }, { "beat": 2, "symbol": "C" }], "doubleBar": true },
+            { "chords": [{ "beat": 0, "symbol": "C" }, { "beat": 2, "symbol": "G" }], "repeatStart": true },
+            { "chords": [{ "beat": 0, "symbol": "Am" }, { "beat": 2, "symbol": "F" }] },
+            { "chords": [{ "beat": 0, "symbol": "C" }, { "beat": 2, "symbol": "G" }] },
+            { "chords": [{ "beat": 0, "symbol": "F" }, { "beat": 2, "symbol": "C" }], "repeatEnd": true, "repeatLabel": "x2" }
+          ]
+        },
+        {
+          "mark": "A''",
+          "subtitle": "Verse 3 & Final Chorus",
+          "bars": [
+            { "chords": [{ "beat": 0, "symbol": "C" }, { "beat": 2, "symbol": "G" }] },
+            { "chords": [{ "beat": 0, "symbol": "Am" }, { "beat": 2, "symbol": "F" }] },
+            { "chords": [{ "beat": 0, "symbol": "C" }, { "beat": 2, "symbol": "G" }] },
+            { "chords": [{ "beat": 0, "symbol": "F" }, { "beat": 2, "symbol": "C" }] },
+            { "chords": [{ "beat": 0, "symbol": "Am" }, { "beat": 2, "symbol": "G" }] },
+            { "chords": [{ "beat": 0, "symbol": "F" }, { "beat": 2, "symbol": "C" }] },
+            { "chords": [{ "beat": 0, "symbol": "C" }, { "beat": 2, "symbol": "G" }] },
+            { "chords": [{ "beat": 0, "symbol": "F" }, { "beat": 2, "symbol": "C" }], "doubleBar": true }
+          ]
+        },
+        {
+          "mark": "Outro",
+          "subtitle": "Ending",
+          "bars": [
+            { "chords": [{ "beat": 0, "symbol": "F" }, { "beat": 2, "symbol": "Em" }] },
+            { "chords": [{ "beat": 0, "symbol": "Dm" }, { "beat": 2, "symbol": "C" }] },
+            { "chords": [{ "beat": 0, "symbol": "Bb" }, { "beat": 2, "symbol": "F" }] },
+            { "chords": [{ "beat": 0, "symbol": "G" }] },
+            { "chords": [{ "beat": 0, "symbol": "C" }], "fermata": true, "finalBar": true }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ben_e_king_stand_by_me",
+      "title": "Stand By Me",
+      "artist": "Ben E. King",
+      "orig_key_pc": 9,
+      "key_label": "A Major (Capo 2 / Play G)",
+      "default_transpose": -2,
+      "capo_label": "Capo 2 (Play G)",
+      "bpm": 118,
+      "feel": "Soul / Acoustic Groove",
+      "practice_point": "永遠の定番4コード循環（G-Em-C-D）とミュートを交えた右手のグルーヴ練習",
+      "sections": [
+        {
+          "mark": "Intro",
+          "subtitle": "Bass & Acoustic Groove",
+          "bars": [
+            { "chords": [{ "beat": 0, "symbol": "A" }], "repeatStart": true },
+            { "chords": [{ "beat": 0, "symbol": "A" }] },
+            { "chords": [{ "beat": 0, "symbol": "F#m" }] },
+            { "chords": [{ "beat": 0, "symbol": "F#m" }] },
+            { "chords": [{ "beat": 0, "symbol": "D" }] },
+            { "chords": [{ "beat": 0, "symbol": "E" }] },
+            { "chords": [{ "beat": 0, "symbol": "A" }] },
+            { "chords": [{ "beat": 0, "symbol": "A" }], "repeatEnd": true, "repeatLabel": "x2" }
+          ]
+        },
+        {
+          "mark": "A",
+          "subtitle": "Verse 1",
+          "bars": [
+            { "chords": [{ "beat": 0, "symbol": "A" }] },
+            { "chords": [{ "beat": 0, "symbol": "A" }] },
+            { "chords": [{ "beat": 0, "symbol": "F#m" }] },
+            { "chords": [{ "beat": 0, "symbol": "F#m" }] },
+            { "chords": [{ "beat": 0, "symbol": "D" }] },
+            { "chords": [{ "beat": 0, "symbol": "E" }] },
+            { "chords": [{ "beat": 0, "symbol": "A" }] },
+            { "chords": [{ "beat": 0, "symbol": "A" }], "doubleBar": true }
+          ]
+        },
+        {
+          "mark": "B",
+          "subtitle": "Chorus 1",
+          "bars": [
+            { "chords": [{ "beat": 0, "symbol": "A" }] },
+            { "chords": [{ "beat": 0, "symbol": "A" }] },
+            { "chords": [{ "beat": 0, "symbol": "F#m" }] },
+            { "chords": [{ "beat": 0, "symbol": "F#m" }] },
+            { "chords": [{ "beat": 0, "symbol": "D" }] },
+            { "chords": [{ "beat": 0, "symbol": "E" }] },
+            { "chords": [{ "beat": 0, "symbol": "A" }] },
+            { "chords": [{ "beat": 0, "symbol": "A" }], "doubleBar": true }
+          ]
+        },
+        {
+          "mark": "A'",
+          "subtitle": "Verse 2 & Chorus 2",
+          "bars": [
+            { "chords": [{ "beat": 0, "symbol": "A" }], "repeatStart": true },
+            { "chords": [{ "beat": 0, "symbol": "A" }] },
+            { "chords": [{ "beat": 0, "symbol": "F#m" }] },
+            { "chords": [{ "beat": 0, "symbol": "F#m" }] },
+            { "chords": [{ "beat": 0, "symbol": "D" }] },
+            { "chords": [{ "beat": 0, "symbol": "E" }] },
+            { "chords": [{ "beat": 0, "symbol": "A" }] },
+            { "chords": [{ "beat": 0, "symbol": "A" }], "repeatEnd": true, "repeatLabel": "x2" }
+          ]
+        },
+        {
+          "mark": "Solo",
+          "subtitle": "Strings / Guitar Solo",
+          "bars": [
+            { "chords": [{ "beat": 0, "symbol": "A" }] },
+            { "chords": [{ "beat": 0, "symbol": "A" }] },
+            { "chords": [{ "beat": 0, "symbol": "F#m" }] },
+            { "chords": [{ "beat": 0, "symbol": "F#m" }] },
+            { "chords": [{ "beat": 0, "symbol": "D" }] },
+            { "chords": [{ "beat": 0, "symbol": "E" }] },
+            { "chords": [{ "beat": 0, "symbol": "A" }] },
+            { "chords": [{ "beat": 0, "symbol": "A" }], "doubleBar": true }
+          ]
+        },
+        {
+          "mark": "Outro",
+          "subtitle": "Final Chorus & Fade / Ending",
+          "bars": [
+            { "chords": [{ "beat": 0, "symbol": "A" }], "repeatStart": true },
+            { "chords": [{ "beat": 0, "symbol": "A" }] },
+            { "chords": [{ "beat": 0, "symbol": "F#m" }] },
+            { "chords": [{ "beat": 0, "symbol": "F#m" }] },
+            { "chords": [{ "beat": 0, "symbol": "D" }] },
+            { "chords": [{ "beat": 0, "symbol": "E" }] },
+            { "chords": [{ "beat": 0, "symbol": "A" }] },
+            { "chords": [{ "beat": 0, "symbol": "A" }], "repeatEnd": true, "repeatLabel": "x2" },
+            { "chords": [{ "beat": 0, "symbol": "A" }], "fermata": true, "finalBar": true }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "spitz_sora_mo_toberu_hazu",
+      "title": "空も飛べるはず",
+      "artist": "スピッツ",
+      "orig_key_pc": 0,
+      "key_label": "C Major",
+      "default_transpose": 0,
+      "capo_label": "Capo 0 (Open)",
+      "bpm": 75,
+      "feel": "Slow 8-Beat Pop",
+      "practice_point": "アルペジオの入門に最適なゆったりテンポと、C-G-Am-Em-Fの基本コードワーク",
+      "sections": [
+        {
+          "mark": "Intro",
+          "subtitle": "Clean Guitar Arpeggio",
+          "bars": [
+            { "chords": [{ "beat": 0, "symbol": "C" }] },
+            { "chords": [{ "beat": 0, "symbol": "G" }] },
+            { "chords": [{ "beat": 0, "symbol": "Am" }] },
+            { "chords": [{ "beat": 0, "symbol": "Em" }] },
+            { "chords": [{ "beat": 0, "symbol": "F" }] },
+            { "chords": [{ "beat": 0, "symbol": "C" }] },
+            { "chords": [{ "beat": 0, "symbol": "F" }] },
+            { "chords": [{ "beat": 0, "symbol": "G" }], "doubleBar": true }
+          ]
+        },
+        {
+          "mark": "A",
+          "subtitle": "Verse 1",
+          "bars": [
+            { "chords": [{ "beat": 0, "symbol": "C" }] },
+            { "chords": [{ "beat": 0, "symbol": "G" }] },
+            { "chords": [{ "beat": 0, "symbol": "Am" }] },
+            { "chords": [{ "beat": 0, "symbol": "Em" }] },
+            { "chords": [{ "beat": 0, "symbol": "F" }] },
+            { "chords": [{ "beat": 0, "symbol": "C" }] },
+            { "chords": [{ "beat": 0, "symbol": "Dm7" }] },
+            { "chords": [{ "beat": 0, "symbol": "G" }] },
+            { "chords": [{ "beat": 0, "symbol": "C" }] },
+            { "chords": [{ "beat": 0, "symbol": "G" }] },
+            { "chords": [{ "beat": 0, "symbol": "Am" }] },
+            { "chords": [{ "beat": 0, "symbol": "Em" }] },
+            { "chords": [{ "beat": 0, "symbol": "F" }] },
+            { "chords": [{ "beat": 0, "symbol": "G" }] },
+            { "chords": [{ "beat": 0, "symbol": "C" }] },
+            { "chords": [{ "beat": 0, "symbol": "C" }], "doubleBar": true }
+          ]
+        },
+        {
+          "mark": "B",
+          "subtitle": "Chorus 1",
+          "bars": [
+            { "chords": [{ "beat": 0, "symbol": "F" }] },
+            { "chords": [{ "beat": 0, "symbol": "G" }] },
+            { "chords": [{ "beat": 0, "symbol": "Em7" }] },
+            { "chords": [{ "beat": 0, "symbol": "Am" }] },
+            { "chords": [{ "beat": 0, "symbol": "Dm7" }] },
+            { "chords": [{ "beat": 0, "symbol": "G" }] },
+            { "chords": [{ "beat": 0, "symbol": "C" }] },
+            { "chords": [{ "beat": 0, "symbol": "C7" }] },
+            { "chords": [{ "beat": 0, "symbol": "F" }] },
+            { "chords": [{ "beat": 0, "symbol": "G" }] },
+            { "chords": [{ "beat": 0, "symbol": "Em7" }] },
+            { "chords": [{ "beat": 0, "symbol": "Am" }] },
+            { "chords": [{ "beat": 0, "symbol": "Dm7" }] },
+            { "chords": [{ "beat": 0, "symbol": "G" }] },
+            { "chords": [{ "beat": 0, "symbol": "C" }] },
+            { "chords": [{ "beat": 0, "symbol": "G" }], "doubleBar": true }
+          ]
+        },
+        {
+          "mark": "Outro",
+          "subtitle": "Ending Arpeggio",
+          "bars": [
+            { "chords": [{ "beat": 0, "symbol": "C" }] },
+            { "chords": [{ "beat": 0, "symbol": "G" }] },
+            { "chords": [{ "beat": 0, "symbol": "Am" }] },
+            { "chords": [{ "beat": 0, "symbol": "Em" }] },
+            { "chords": [{ "beat": 0, "symbol": "F" }] },
+            { "chords": [{ "beat": 0, "symbol": "G" }] },
+            { "chords": [{ "beat": 0, "symbol": "C" }], "fermata": true, "finalBar": true }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "bob_dylan_knockin_on_heavens_door",
+      "title": "Knockin' on Heaven's Door",
+      "artist": "Bob Dylan",
+      "orig_key_pc": 7,
+      "key_label": "G Major",
+      "default_transpose": 0,
+      "capo_label": "Capo 0 (Open)",
+      "bpm": 69,
+      "feel": "Folk Rock Ballad",
+      "practice_point": "初心者〜中級者の必須4コード（G-D-Am7 / G-D-C）とダイナミクス表現の練習",
+      "sections": [
+        {
+          "mark": "Intro",
+          "subtitle": "Acoustic Strumming",
+          "bars": [
+            { "chords": [{ "beat": 0, "symbol": "G" }, { "beat": 2, "symbol": "D" }] },
+            { "chords": [{ "beat": 0, "symbol": "Am7" }] },
+            { "chords": [{ "beat": 0, "symbol": "G" }, { "beat": 2, "symbol": "D" }] },
+            { "chords": [{ "beat": 0, "symbol": "C" }], "doubleBar": true }
+          ]
+        },
+        {
+          "mark": "A",
+          "subtitle": "Verse 1",
+          "bars": [
+            { "chords": [{ "beat": 0, "symbol": "G" }, { "beat": 2, "symbol": "D" }], "repeatStart": true },
+            { "chords": [{ "beat": 0, "symbol": "Am7" }] },
+            { "chords": [{ "beat": 0, "symbol": "G" }, { "beat": 2, "symbol": "D" }] },
+            { "chords": [{ "beat": 0, "symbol": "C" }], "repeatEnd": true, "repeatLabel": "x2" }
+          ]
+        },
+        {
+          "mark": "B",
+          "subtitle": "Chorus 1",
+          "bars": [
+            { "chords": [{ "beat": 0, "symbol": "G" }, { "beat": 2, "symbol": "D" }], "repeatStart": true },
+            { "chords": [{ "beat": 0, "symbol": "Am7" }] },
+            { "chords": [{ "beat": 0, "symbol": "G" }, { "beat": 2, "symbol": "D" }] },
+            { "chords": [{ "beat": 0, "symbol": "C" }], "repeatEnd": true, "repeatLabel": "x2" }
+          ]
+        },
+        {
+          "mark": "A'",
+          "subtitle": "Verse 2 & Final Chorus",
+          "bars": [
+            { "chords": [{ "beat": 0, "symbol": "G" }, { "beat": 2, "symbol": "D" }], "repeatStart": true },
+            { "chords": [{ "beat": 0, "symbol": "Am7" }] },
+            { "chords": [{ "beat": 0, "symbol": "G" }, { "beat": 2, "symbol": "D" }] },
+            { "chords": [{ "beat": 0, "symbol": "C" }], "repeatEnd": true, "repeatLabel": "x4" }
+          ]
+        },
+        {
+          "mark": "Outro",
+          "subtitle": "Ending",
+          "bars": [
+            { "chords": [{ "beat": 0, "symbol": "G" }, { "beat": 2, "symbol": "D" }] },
+            { "chords": [{ "beat": 0, "symbol": "C" }] },
+            { "chords": [{ "beat": 0, "symbol": "G" }], "fermata": true, "finalBar": true }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "john_denver_country_roads",
+      "title": "Take Me Home, Country Roads",
+      "artist": "John Denver",
+      "orig_key_pc": 9,
+      "key_label": "A Major (Capo 2 / Play G)",
+      "default_transpose": -2,
+      "capo_label": "Capo 2 (Play G)",
+      "bpm": 82,
+      "feel": "Country Folk 8-Beat",
+      "practice_point": "カントリー調の軽快な8ビートストロークと、BridgeのFコードを含む展開練習",
+      "sections": [
+        {
+          "mark": "Intro",
+          "subtitle": "Acoustic Guitar",
+          "bars": [
+            { "chords": [{ "beat": 0, "symbol": "A" }] },
+            { "chords": [{ "beat": 0, "symbol": "A" }] },
+            { "chords": [{ "beat": 0, "symbol": "A" }] },
+            { "chords": [{ "beat": 0, "symbol": "A" }], "doubleBar": true }
+          ]
+        },
+        {
+          "mark": "A",
+          "subtitle": "Verse 1",
+          "bars": [
+            { "chords": [{ "beat": 0, "symbol": "A" }] },
+            { "chords": [{ "beat": 0, "symbol": "F#m" }] },
+            { "chords": [{ "beat": 0, "symbol": "E" }] },
+            { "chords": [{ "beat": 0, "symbol": "D" }, { "beat": 2, "symbol": "A" }] },
+            { "chords": [{ "beat": 0, "symbol": "A" }] },
+            { "chords": [{ "beat": 0, "symbol": "F#m" }] },
+            { "chords": [{ "beat": 0, "symbol": "E" }] },
+            { "chords": [{ "beat": 0, "symbol": "D" }, { "beat": 2, "symbol": "A" }], "doubleBar": true }
+          ]
+        },
+        {
+          "mark": "B",
+          "subtitle": "Chorus",
+          "bars": [
+            { "chords": [{ "beat": 0, "symbol": "A" }] },
+            { "chords": [{ "beat": 0, "symbol": "E" }] },
+            { "chords": [{ "beat": 0, "symbol": "F#m" }] },
+            { "chords": [{ "beat": 0, "symbol": "D" }] },
+            { "chords": [{ "beat": 0, "symbol": "A" }] },
+            { "chords": [{ "beat": 0, "symbol": "E" }] },
+            { "chords": [{ "beat": 0, "symbol": "D" }] },
+            { "chords": [{ "beat": 0, "symbol": "A" }], "doubleBar": true }
+          ]
+        },
+        {
+          "mark": "C",
+          "subtitle": "Bridge",
+          "bars": [
+            { "chords": [{ "beat": 0, "symbol": "F#m" }, { "beat": 2, "symbol": "E" }] },
+            { "chords": [{ "beat": 0, "symbol": "A" }] },
+            { "chords": [{ "beat": 0, "symbol": "D" }, { "beat": 2, "symbol": "A" }] },
+            { "chords": [{ "beat": 0, "symbol": "E" }] },
+            { "chords": [{ "beat": 0, "symbol": "F#m" }, { "beat": 2, "symbol": "G" }] },
+            { "chords": [{ "beat": 0, "symbol": "D" }, { "beat": 2, "symbol": "A" }] },
+            { "chords": [{ "beat": 0, "symbol": "E" }] },
+            { "chords": [{ "beat": 0, "symbol": "E7" }], "doubleBar": true }
+          ]
+        },
+        {
+          "mark": "Outro",
+          "subtitle": "Final Chorus & Ending",
+          "bars": [
+            { "chords": [{ "beat": 0, "symbol": "A" }] },
+            { "chords": [{ "beat": 0, "symbol": "E" }] },
+            { "chords": [{ "beat": 0, "symbol": "F#m" }] },
+            { "chords": [{ "beat": 0, "symbol": "D" }] },
+            { "chords": [{ "beat": 0, "symbol": "A" }] },
+            { "chords": [{ "beat": 0, "symbol": "E" }] },
+            { "chords": [{ "beat": 0, "symbol": "D" }] },
+            { "chords": [{ "beat": 0, "symbol": "A" }], "fermata": true, "finalBar": true }
+          ]
+        }
+      ]
+    }
+  ],
+  "ufret_queue": [
+    { "title": "少年時代", "artist": "井上陽水", "slug": "inoue_shonen_jidai", "practice_point": "定番バラードの分数コードとアルペジオ練習" },
+    { "title": "マリーゴールド", "artist": "あいみょん", "slug": "aimyon_marigold", "practice_point": "Capo 2のカノン進行と16ビート混じりの軽快なストローク" },
+    { "title": "糸", "artist": "中島みゆき", "slug": "nakajima_ito", "practice_point": "Capo 3のゆったりバラードと下降ベースクリシェ" },
+    { "title": "乾杯", "artist": "長渕剛", "slug": "nagabuchi_kanpai", "practice_point": "フォークギターの基本ストロークとスリーフィンガー" },
+    { "title": "いとしのエリー", "artist": "サザンオールスターズ", "slug": "southern_itoshino_ellie", "practice_point": "美しいバラードのコードワークとセカンダリードミナント" },
+    { "title": "ルージュの伝言", "artist": "荒井由実", "slug": "yuming_rouge_no_dengon", "practice_point": "アップテンポなロックンロール8ビートストローク" },
+    { "title": "I LOVE YOU", "artist": "尾崎豊", "slug": "ozaki_i_love_you", "practice_point": "王道循環コード（I-VI-IV-V）のアルペジオ表現" },
+    { "title": "ひまわりの約束", "artist": "秦基博", "slug": "hata_himawari", "practice_point": "Capo 3の繊細なアルペジオとストロークの切り替え" },
+    { "title": "なごり雪", "artist": "イルカ", "slug": "iruka_nagoriyuki", "practice_point": "フォーク定番の3連・8ビートアルペジオ" },
+    { "title": "卒業写真", "artist": "荒井由実", "slug": "yuming_sotsugyo_shashin", "practice_point": "メジャー7thと分数コードを織り交ぜた名曲進行" }
+  ]
+}

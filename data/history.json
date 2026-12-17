@@ -1,0 +1,65 @@
+{
+  "songs": [
+    {
+      "date": "2026-12-17",
+      "slug": "beatles_let_it_be",
+      "title": "Let It Be",
+      "artist": "The Beatles",
+      "key": "C Major",
+      "capo": "Capo 0 (Open)",
+      "bpm": 72,
+      "practice_point": "世界一有名な王道4コード進行（C-G-Am-F）と下降ベースライン（F-Em-Dm-C）",
+      "html": "sheets/2026-12-17_beatles_let_it_be.html",
+      "pdf": "sheets/2026-12-17_beatles_let_it_be.pdf",
+      "auto_generated": true
+    },
+    {
+      "date": "2026-12-17",
+      "slug": "spitz_cherry",
+      "title": "チェリー",
+      "artist": "スピッツ",
+      "key": "C Major",
+      "capo": "Capo 0",
+      "bpm": 97,
+      "practice_point": "王道のカノン進行・2拍コードチェンジ・FコードとB♭add9の押さえ分け",
+      "html": "sheets/2026-12-17_spitz_cherry.html",
+      "pdf": "sheets/2026-12-17_spitz_cherry.pdf"
+    },
+    {
+      "date": "2026-12-17",
+      "slug": "september",
+      "title": "September",
+      "artist": "竹内まりや",
+      "key": "D Major → E♭ Major (+1転調)",
+      "capo": "Capo 0 (定番: Capo 2)",
+      "bpm": null,
+      "practice_point": "分数コード・m7-5・後半の半音上転調を含むシティポップ進行",
+      "html": "sheets/2026-12-17_september.html",
+      "pdf": "sheets/2026-12-17_september.pdf"
+    },
+    {
+      "date": "2026-12-17",
+      "slug": "eikou_no_kakehashi_capo4",
+      "title": "栄光の架橋",
+      "artist": "ゆず",
+      "key": "E Major (Capo 4 / Play C)",
+      "capo": "Capo 4",
+      "bpm": 83,
+      "practice_point": "ゆったり8ビートバラードのストローク＆アルペジオ、セカンダリードミナント(E7/D7)",
+      "html": "sheets/2026-12-17_eikou_no_kakehashi_capo4.html",
+      "pdf": "sheets/2026-12-17_eikou_no_kakehashi_capo4.pdf"
+    },
+    {
+      "date": "2026-12-17",
+      "slug": "gin_no_tsuki",
+      "title": "銀の月",
+      "artist": "佐野元春 ＆ THE COYOTE BAND",
+      "key": "G Major",
+      "capo": "Capo 0",
+      "bpm": null,
+      "practice_point": "ペダルベース下降クリシェ(D/C→C/B→D/A)とロックンロールリフ(G-B♭-C-E♭)",
+      "html": "sheets/2026-12-17_gin_no_tsuki.html",
+      "pdf": "sheets/2026-12-17_gin_no_tsuki.pdf"
+    }
+  ]
+}

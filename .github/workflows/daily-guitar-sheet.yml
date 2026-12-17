@@ -1,0 +1,58 @@
+name: Daily Guitar Chord Sheet
+
+on:
+  schedule:
+    # 毎日 8:00 JST (23:00 UTC) に自動実行
+    - cron: "0 23 * * *"
+    # 予備実行枠: 8:30 JST (23:30 UTC) ※当日分が作成済みなら自動スキップ
+    - cron: "30 23 * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "当日分が存在しても強制的に次の1曲を生成する"
+        required: false
+        default: "false"
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install Japanese fonts & Chromium for clean PDF engraving
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y fonts-noto-cjk fonts-dejavu-core
+          pip install playwright
+          playwright install chromium
+
+      - name: Generate daily guitar chord sheet (HTML + A4 PDF)
+        run: |
+          if [ "${{ github.event.inputs.force }}" = "true" ]; then
+            python3 scripts/generate_daily_sheet.py --force
+          else
+            python3 scripts/generate_daily_sheet.py
+          fi
+
+      - name: Commit and push updated sheets & archive
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/history.json docs/
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "feat: add daily guitar chord sheet ($(TZ=Asia/Tokyo date +%Y-%m-%d))"
+            git push
+          fi

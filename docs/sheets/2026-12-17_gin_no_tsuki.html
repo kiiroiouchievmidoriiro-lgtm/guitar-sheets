@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>銀の月 — 五線譜コード譜（リズムチャート）</title>
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+  <style>
+    .sheet-paper {
+      background-color: #ffffff;
+      color: #111827;
+      box-shadow: 0 4px 24px rgba(0, 0, 0, 0.12);
+    }
+    .chord-text {
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+      font-weight: 700;
+      fill: #111827;
+    }
+    .rehearsal-box {
+      fill: #111827;
+    }
+    .rehearsal-text {
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+      font-weight: 700;
+      fill: #ffffff;
+    }
+    .bar-num {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11px;
+      fill: #6b7280;
+    }
+    .staff-line {
+      stroke: #374151;
+      stroke-width: 1;
+    }
+    .bar-line {
+      stroke: #111827;
+      stroke-width: 1.4;
+    }
+    .bar-line-thick {
+      stroke: #111827;
+      stroke-width: 4;
+    }
+    .slash-head {
+      fill: #111827;
+    }
+    .rhythm-stem {
+      stroke: #111827;
+      stroke-width: 1.4;
+    }
+    .rhythm-beam {
+      fill: #111827;
+    }
+    .clef-text {
+      font-family: "Times New Roman", "Apple Symbols", "Segoe UI Symbol", serif;
+      fill: #111827;
+    }
+    .timesig-text {
+      font-family: "Times New Roman", Georgia, serif;
+      font-weight: 700;
+      fill: #111827;
+    }
+    .section-note {
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif;
+      fill: #4b5563;
+      font-size: 12px;
+    }
+
+    @media print {
+      body {
+        background: #ffffff !important;
+        color: #000000 !important;
+        padding: 0 !important;
+        margin: 0 !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+      .sheet-paper {
+        box-shadow: none !important;
+        border: none !important;
+        padding: 8mm 10mm !important;
+        max-width: 100% !important;
+        margin: 0 !important;
+      }
+      .system-block {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased min-h-screen">
+  <div class="max-w-5xl mx-auto px-3 sm:px-6 py-4 space-y-4">
+    <!-- Control Toolbar -->
+    <div class="no-print bg-[var(--card)] border border-[var(--border)] rounded-xl p-3 sm:p-4 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex flex-wrap items-center gap-3">
+        <div class="flex items-center gap-1.5">
+          <span class="text-xs font-medium text-[var(--muted-foreground)]">移調 (Key):</span>
+          <button id="btn-down" type="button" class="px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--background)] hover:opacity-80 text-xs font-semibold cursor-pointer">−1</button>
+          <span id="key-badge" class="min-w-[84px] text-center text-xs font-mono font-bold px-2 py-1 rounded-md bg-[var(--secondary)] text-[var(--secondary-foreground)]">G (原曲)</span>
+          <button id="btn-up" type="button" class="px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--background)] hover:opacity-80 text-xs font-semibold cursor-pointer">+1</button>
+          <button id="btn-reset" type="button" class="px-2 py-1 rounded-md text-xs text-[var(--muted-foreground)] hover:text-[var(--foreground)] underline cursor-pointer">戻す</button>
+        </div>
+
+        <div class="h-4 w-px bg-[var(--border)] hidden sm:block"></div>
+
+        <div class="flex items-center gap-1.5">
+          <span class="text-xs font-medium text-[var(--muted-foreground)]">リズム表記:</span>
+          <div class="inline-flex rounded-md border border-[var(--border)] overflow-hidden text-xs">
+            <button id="mode-slash" type="button" class="px-2.5 py-1 font-medium cursor-pointer bg-[var(--primary)] text-[var(--primary-foreground)]">スラッシュ (4分)</button>
+            <button id="mode-8beat" type="button" class="px-2.5 py-1 font-medium cursor-pointer bg-[var(--background)] text-[var(--foreground)]">8ビート譜</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2">
+        <button id="btn-print" type="button" class="px-3.5 py-1.5 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] text-xs font-semibold hover:opacity-90 cursor-pointer flex items-center gap-1.5">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>
+          印刷 / PDF保存
+        </button>
+      </div>
+    </div>
+
+    <!-- Printable Sheet Paper -->
+    <main class="sheet-paper rounded-xl border border-gray-200 px-4 sm:px-8 py-6 sm:py-8">
+      <!-- Sheet Header -->
+      <header class="border-b-2 border-gray-900 pb-4 mb-6 flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+        <div>
+          <p class="text-xs tracking-widest uppercase text-gray-500 font-semibold">Chord Chart / Rhythm Sheet</p>
+          <h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-gray-900 mt-0.5">銀の月</h1>
+          <p class="text-sm text-gray-600 mt-1">佐野元春 ＆ THE COYOTE BAND</p>
+        </div>
+        <div class="text-xs sm:text-right text-gray-700 space-y-0.5 font-mono">
+          <div><span class="font-semibold">Key:</span> <span id="header-key">G Major (Original)</span></div>
+          <div><span class="font-semibold">Time:</span> 4/4 &nbsp;|&nbsp; <span class="font-semibold">Feel:</span> 8-Beat Rock</div>
+          <div id="header-capo" class="text-gray-500">Capo: 0 (Open)</div>
+        </div>
+      </header>
+
+      <!-- Score Container -->
+      <div id="score-root" class="space-y-2 overflow-x-auto"></div>
+
+      <!-- Footer -->
+      <footer class="mt-8 pt-4 border-t border-gray-200 flex flex-col sm:flex-row justify-between gap-2 text-xs text-gray-500">
+        <div>※ スラッシュ記号（/）は4/4拍子の各拍を表します。反復記号・セクション構成は原曲進行に基づくリズムチャート表記です。</div>
+        <div class="font-mono shrink-0">Gin no Tsuki — Rhythm &amp; Chord Chart</div>
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 1. Musical Data: 佐野元春 & THE COYOTE BAND「銀の月」 (Key = G Major, 4/4)
+    // =========================================================================
+    // Each bar: { chords: [{ beat: 0..3, symbol: "G" }], repeatStart?, repeatEnd?, repeatLabel?, doubleBar?, finalBar?, fermata?, nc?, cue? }
+    const SECTIONS = [
+      {
+        mark: "Intro",
+        subtitle: "Drum / Riff In",
+        bars: [
+          { chords: [{ beat: 0, symbol: "N.C." }], nc: true, cue: "Count / Pickup" },
+          { chords: [{ beat: 0, symbol: "G" }] },
+          { chords: [{ beat: 0, symbol: "C" }] },
+          { chords: [{ beat: 0, symbol: "Cm" }] },
+          { chords: [{ beat: 0, symbol: "G" }], doubleBar: true }
+        ]
+      },
+      {
+        mark: "A",
+        subtitle: "Verse 1",
+        bars: [
+          { chords: [{ beat: 0, symbol: "C" }] },
+          { chords: [{ beat: 0, symbol: "C" }] },
+          { chords: [{ beat: 0, symbol: "C" }] },
+          { chords: [{ beat: 0, symbol: "G" }] },
+          { chords: [{ beat: 0, symbol: "C" }] },
+          { chords: [{ beat: 0, symbol: "C" }] },
+          { chords: [{ beat: 0, symbol: "C" }] },
+          { chords: [{ beat: 0, symbol: "G" }] },
+          { chords: [{ beat: 0, symbol: "C" }] },
+          { chords: [{ beat: 0, symbol: "Bm" }] },
+          { chords: [{ beat: 0, symbol: "Am" }, { beat: 2, symbol: "C" }] },
+          { chords: [{ beat: 0, symbol: "G" }], doubleBar: true }
+        ]
+      },
+      {
+        mark: "A'",
+        subtitle: "Verse 2",
+        bars: [
+          { chords: [{ beat: 0, symbol: "C" }] },
+          { chords: [{ beat: 0, symbol: "C" }] },
+          { chords: [{ beat: 0, symbol: "C" }] },
+          { chords: [{ beat: 0, symbol: "G" }] },
+          { chords: [{ beat: 0, symbol: "C" }] },
+          { chords: [{ beat: 0, symbol: "C" }] },
+          { chords: [{ beat: 0, symbol: "C" }] },
+          { chords: [{ beat: 0, symbol: "G" }] },
+          { chords: [{ beat: 0, symbol: "C" }] },
+          { chords: [{ beat: 0, symbol: "Bm" }] },
+          { chords: [{ beat: 0, symbol: "Am" }, { beat: 2, symbol: "Cm" }] },
+          { chords: [{ beat: 0, symbol: "G" }], doubleBar: true }
+        ]
+      },
+      {
+        mark: "B",
+        subtitle: "Chorus 1",
+        bars: [
+          { chords: [{ beat: 0, symbol: "G" }] },
+          { chords: [{ beat: 0, symbol: "Gmaj7" }] },
+          { chords: [{ beat: 0, symbol: "C/G" }] },
+          { chords: [{ beat: 0, symbol: "C/G" }] },
+          { chords: [{ beat: 0, symbol: "G" }] },
+          { chords: [{ beat: 0, symbol: "Gmaj7" }] },
+          { chords: [{ beat: 0, symbol: "C/G" }] },
+          { chords: [{ beat: 0, symbol: "C/G" }] },
+          { chords: [{ beat: 0, symbol: "D/C" }, { beat: 2, symbol: "C" }] },
+          { chords: [{ beat: 0, symbol: "D/C" }] },
+          { chords: [{ beat: 0, symbol: "Bm" }, { beat: 2, symbol: "C/B" }] },
+          { chords: [{ beat: 0, symbol: "D/B" }] },
+          { chords: [{ beat: 0, symbol: "D/A" }, { beat: 2, symbol: "C/A" }] },
+          { chords: [{ beat: 0, symbol: "Cm" }] },
+          { chords: [{ beat: 0, symbol: "G" }] },
+          { chords: [{ beat: 0, symbol: "G" }], doubleBar: true }
+        ]
+      },
+      {
+        mark: "C",
+        subtitle: "Bridge",
+        bars: [
+          { chords: [{ beat: 0, symbol: "C/G" }] },
+          { chords: [{ beat: 0, symbol: "C/G" }] },
+          { chords: [{ beat: 0, symbol: "C/G" }] },
+          { chords: [{ beat: 0, symbol: "G" }] },
+          { chords: [{ beat: 0, symbol: "C/G" }] },
+          { chords: [{ beat: 0, symbol: "C/G" }] },
+          { chords: [{ beat: 0, symbol: "C/G" }] },
+          { chords: [{ beat: 0, symbol: "G" }] },
+          { chords: [{ beat: 0, symbol: "G" }, { beat: 2, symbol: "Bb" }], repeatStart: true },
+          { chords: [{ beat: 0, symbol: "C" }, { beat: 2, symbol: "Eb" }], repeatEnd: true, repeatLabel: "x3" },
+          { chords: [{ beat: 0, symbol: "G" }] },
+          { chords: [{ beat: 0, symbol: "G" }], doubleBar: true }
+        ]
+      },
+      {
+        mark: "Interlude",
+        subtitle: "Instrumental",
+        bars: [
+          { chords: [{ beat: 0, symbol: "G" }, { beat: 2, symbol: "Bb" }], repeatStart: true },
+          { chords: [{ beat: 0, symbol: "C" }, { beat: 2, symbol: "Eb" }], repeatEnd: true, repeatLabel: "x5" },
+          { chords: [{ beat: 0, symbol: "G" }] },
+          { chords: [{ beat: 0, symbol: "G" }], doubleBar: true },
+          { chords: [{ beat: 0, symbol: "G" }] },
+          { chords: [{ beat: 0, symbol: "C/G" }] },
+          { chords: [{ beat: 0, symbol: "G" }] },
+          { chords: [{ beat: 0, symbol: "C/G" }] },
+          { chords: [{ beat: 0, symbol: "D/C" }, { beat: 2, symbol: "C" }] },
+          { chords: [{ beat: 0, symbol: "D/C" }] },
+          { chords: [{ beat: 0, symbol: "Bm" }, { beat: 2, symbol: "C/B" }] },
+          { chords: [{ beat: 0, symbol: "D/B" }] },
+          { chords: [{ beat: 0, symbol: "D/A" }, { beat: 2, symbol: "C/A" }] },
+          { chords: [{ beat: 0, symbol: "Cm6/A" }] },
+          { chords: [{ beat: 0, symbol: "G" }] },
+          { chords: [{ beat: 0, symbol: "G" }], doubleBar: true }
+        ]
+      },
+      {
+        mark: "B'",
+        subtitle: "Chorus 2",
+        bars: [
+          { chords: [{ beat: 0, symbol: "G" }] },
+          { chords: [{ beat: 0, symbol: "Gmaj7" }] },
+          { chords: [{ beat: 0, symbol: "C/G" }] },
+          { chords: [{ beat: 0, symbol: "C/G" }] },
+          { chords: [{ beat: 0, symbol: "G" }] },
+          { chords: [{ beat: 0, symbol: "Gmaj7" }] },
+          { chords: [{ beat: 0, symbol: "C/G" }] },
+          { chords: [{ beat: 0, symbol: "C/G" }] },
+          { chords: [{ beat: 0, symbol: "D/C" }, { beat: 2, symbol: "C" }] },
+          { chords: [{ beat: 0, symbol: "D/C" }] },
+          { chords: [{ beat: 0, symbol: "Bm" }, { beat: 2, symbol: "C/B" }] },
+          { chords: [{ beat: 0, symbol: "D/B" }] },
+          { chords: [{ beat: 0, symbol: "D/A" }, { beat: 2, symbol: "C/A" }] },
+          { chords: [{ beat: 0, symbol: "Cm" }] },
+          { chords: [{ beat: 0, symbol: "G" }] },
+          { chords: [{ beat: 0, symbol: "G" }], doubleBar: true }
+        ]
+      },
+      {
+        mark: "Outro",
+        subtitle: "Ending Riff",
+        bars: [
+          { chords: [{ beat: 0, symbol: "G" }, { beat: 2, symbol: "Bb" }], repeatStart: true },
+          { chords: [{ beat: 0, symbol: "C" }, { beat: 2, symbol: "Eb" }], repeatEnd: true, repeatLabel: "x8" },
+          { chords: [{ beat: 0, symbol: "G" }], fermata: true, finalBar: true }
+        ]
+      }
+    ];
+
+    // =========================================================================
+    // 2. Transposition & Key Signature Engine
+    // =========================================================================
+    const SHARP_NOTES = ["C", "C#", "D", "D#", "E", "F", "F#", "G", "G#", "A", "A#", "B"];
+    const FLAT_NOTES  = ["C", "Db", "D", "Eb", "E", "F", "Gb", "G", "Ab", "A", "Bb", "B"];
+
+    // Key info indexed by pitch class (0=C .. 11=B), G=7
+    const KEY_SIGS = {
+      0:  { name: "C",  type: null, count: 0, useFlat: false },
+      1:  { name: "Db", type: "b",  count: 5, useFlat: true  },
+      2:  { name: "D",  type: "#",  count: 2, useFlat: false },
+      3:  { name: "Eb", type: "b",  count: 3, useFlat: true  },
+      4:  { name: "E",  type: "#",  count: 4, useFlat: false },
+      5:  { name: "F",  type: "b",  count: 1, useFlat: true  },
+      6:  { name: "F#", type: "#",  count: 6, useFlat: false },
+      7:  { name: "G",  type: "#",  count: 1, useFlat: false },
+      8:  { name: "Ab", type: "b",  count: 4, useFlat: true  },
+      9:  { name: "A",  type: "#",  count: 3, useFlat: false },
+      10: { name: "Bb", type: "b",  count: 2, useFlat: true  },
+      11: { name: "B",  type: "#",  count: 5, useFlat: false }
+    };
+
+    // Staff step offsets from top line (F5 = 0, E5 = 0.5, D5 = 1, C5 = 1.5, B4 = 2, A4 = 2.5, G4 = 3)
+    const SHARP_POSITIONS = [0, 1.5, -0.5, 1, 2.5, 0.5, 2]; // F#, C#, G#, D#, A#, E#, B#
+    const FLAT_POSITIONS  = [2, 0.5, 2.5, 1, 3, 1.5, 3.5];  // Bb, Eb, Ab, Db, Gb, Cb, Fb
+
+    function noteToPc(note) {
+      const m = note.match(/^([A-G])([#b]?)$/);
+      if (!m) return -1;
+      const base = { C:0, D:2, E:4, F:5, G:7, A:9, B:11 }[m[1]];
+      const acc = m[2] === "#" ? 1 : m[2] === "b" ? -1 : 0;
+      return (base + acc + 12) % 12;
+    }
+
+    function formatAccidental(str) {
+      return str.replace(/#/g, "♯").replace(/b/g, "♭");
+    }
+
+    function transposeNote(note, semitones, preferFlat) {
+      const pc = noteToPc(note);
+      if (pc < 0) return note;
+      const newPc = (pc + semitones + 120) % 12;
+      // Preserve flat spelling for borrowed chords (bIII, bVI) in sharp keys like G -> Bb, Eb
+      const useFlat = preferFlat || (semitones === 0 && note.includes("b")) || [3, 10, 8, 1].includes(newPc) && (preferFlat || note.includes("b"));
+      return useFlat ? FLAT_NOTES[newPc] : SHARP_NOTES[newPc];
+    }
+
+    function transposeChord(symbol, semitones, preferFlat) {
+      if (symbol === "N.C.") return "N.C.";
+      const parts = symbol.split("/");
+      const main = parts[0];
+      const bass = parts[1];
+      const m = main.match(/^([A-G][#b]?)(.*)$/);
+      if (!m) return symbol;
+      const newRoot = transposeNote(m[1], semitones, preferFlat);
+      let res = newRoot + m[2];
+      if (bass) {
+        res += "/" + transposeNote(bass, semitones, preferFlat);
+      }
+      return formatAccidental(res);
+    }
+
+    // =========================================================================
+    // 3. SVG Engraving Engine (5-Line Staff + Rhythm Slashes + Chord Symbols)
+    // =========================================================================
+    const SVG_NS = "http://www.w3.org/2000/svg";
+
+    function el(tag, attrs = {}, text = null) {
+      const node = document.createElementNS(SVG_NS, tag);
+      for (const [k, v] of Object.entries(attrs)) {
+        node.setAttribute(k, String(v));
+      }
+      if (text !== null) node.textContent = text;
+      return node;
+    }
+
+    function drawSlash(svg, x, staffTop, sp) {
+      // Standard jazz/rock rhythmic slash centered on middle line (line 3 = staffTop + 2*sp)
+      const cy = staffTop + 2 * sp;
+      const dx = 4.2;
+      const dy = sp * 0.92;
+      const thick = 3.8;
+      const pts = [
+        `${x - dx},${cy + dy}`,
+        `${x + dx - thick},${cy - dy}`,
+        `${x + dx + thick},${cy - dy}`,
+        `${x - dx + thick * 1.45},${cy + dy}`
+      ].join(" ");
+      svg.appendChild(el("polygon", { points: pts, class: "slash-head" }));
+    }
+
+    function draw8BeatBar(svg, xStart, barW, staffTop, sp) {
+      // 8-beat rock rhythm notation: 4 beats grouped as two beamed 8th-note pairs + quarter or 4x 8th pairs
+      // Drawn cleanly as 4 groups of beamed 8th slashes (1 & 2 & 3 & 4 &)
+      const padL = 16;
+      const padR = 14;
+      const usable = barW - padL - padR;
+      const cy = staffTop + 2 * sp;
+      const stemTop = staffTop + 0.1 * sp;
+
+      for (let beat = 0; beat < 4; beat++) {
+        const bx1 = xStart + padL + (beat + 0.12) * (usable / 4);
+        const bx2 = xStart + padL + (beat + 0.62) * (usable / 4);
+
+        // Two diamond/slash noteheads per beat
+        [bx1, bx2].forEach((nx) => {
+          const pts = `${nx - 3.6},${cy + 2.8} ${nx + 3.6},${cy - 2.8} ${nx + 5.2},${cy - 1.2} ${nx - 2.0},${cy + 4.4}`;
+          svg.appendChild(el("polygon", { points: pts, class: "slash-head" }));
+          // Stem up
+          svg.appendChild(el("line", {
+            x1: nx + 4.2, y1: cy - 1.8,
+            x2: nx + 4.2, y2: stemTop,
+            class: "rhythm-stem"
+          }));
+        });
+
+        // Connecting beam
+        svg.appendChild(el("rect", {
+          x: bx1 + 3.5,
+          y: stemTop - 1.5,
+          width: (bx2 - bx1) + 1.4,
+          height: 3.6,
+          class: "rhythm-beam"
+        }));
+      }
+    }
+
+    function drawWholeSlash(svg, xCenter, staffTop, sp, withFermata) {
+      // Open diamond (whole-note rhythm slash) for ending sustained chord
+      const cy = staffTop + 2 * sp;
+      const pts = `${xCenter},${cy - 6} ${xCenter + 7.5},${cy} ${xCenter},${cy + 6} ${xCenter - 7.5},${cy}`;
+      svg.appendChild(el("polygon", {
+        points: pts,
+        fill: "#ffffff",
+        stroke: "#111827",
+        "stroke-width": "2"
+      }));
+      if (withFermata) {
+        const fy = staffTop - 12;
+        svg.appendChild(el("path", {
+          d: `M ${xCenter - 10} ${fy} A 10 8 0 0 1 ${xCenter + 10} ${fy}`,
+          fill: "none",
+          stroke: "#111827",
+          "stroke-width": "1.6"
+        }));
+        svg.appendChild(el("circle", { cx: xCenter, cy: fy - 1.5, r: 1.8, fill: "#111827" }));
+      }
+    }
+
+    function drawKeySignature(svg, xStart, staffTop, sp, keyInfo) {
+      if (!keyInfo || keyInfo.count === 0) return xStart;
+      const positions = keyInfo.type === "#" ? SHARP_POSITIONS : FLAT_POSITIONS;
+      const glyph = keyInfo.type === "#" ? "♯" : "♭";
+      let x = xStart;
+      for (let i = 0; i < keyInfo.count; i++) {
+        const y = staffTop + positions[i] * sp + (keyInfo.type === "#" ? 5 : 4);
+        svg.appendChild(el("text", {
+          x: x,
+          y: y,
+          "font-size": "16",
+          class: "clef-text"
+        }, glyph));
+        x += 9.5;
+      }
+      return x + 4;
+    }
+
+    function renderScore(semitones, rhythmMode) {
+      const root = document.getElementById("score-root");
+      root.innerHTML = "";
+
+      const origPc = 7; // G
+      const curPc = (origPc + semitones + 120) % 12;
+      const keyInfo = KEY_SIGS[curPc];
+
+      // Update header & badges
+      const dispKey = formatAccidental(keyInfo.name);
+      const diffLabel = semitones === 0 ? "原曲" : (semitones > 0 ? `+${semitones}` : `${semitones}`);
+      document.getElementById("key-badge").textContent = `${dispKey} (${diffLabel})`;
+      document.getElementById("header-key").textContent = `${dispKey} Major` + (semitones === 0 ? " (Original)" : ` (Transposed ${diffLabel})`);
+      const capoVal = (12 - (semitones % 12)) % 12;
+      document.getElementById("header-capo").textContent = semitones === 0
+        ? "Capo: 0 (Open)"
+        : `参考: 原曲キーで弾く場合は Capo ${capoVal} 相当`;
+
+      // Flatten sections into systems of up to 4 bars each (keeping section boundaries clean!)
+      const systems = [];
+      let barCounter = 1;
+
+      SECTIONS.forEach((sec) => {
+        const chunkSize = sec.bars.length === 5 ? 5 : 4;
+        for (let i = 0; i < sec.bars.length; i += chunkSize) {
+          const slice = sec.bars.slice(i, i + chunkSize).map((b, idx) => ({
+            ...b,
+            barNum: barCounter++,
+            sectionMark: (i === 0 && idx === 0) ? sec.mark : null,
+            sectionSubtitle: (i === 0 && idx === 0) ? sec.subtitle : null
+          }));
+          systems.push(slice);
+        }
+      });
+
+      const W = 900;
+      const sp = 10; // staff line spacing
+      const staffHeight = 4 * sp; // 40px
+      const leftMargin = 10;
+      const rightMargin = 12;
+
+      systems.forEach((bars, sysIdx) => {
+        const hasMark = Boolean(bars[0].sectionMark);
+        const topOffset = hasMark ? 58 : 42;
+        const svgH = topOffset + staffHeight + 24;
+
+        const wrapper = document.createElement("div");
+        wrapper.className = "system-block w-full";
+
+        const svg = el("svg", {
+          viewBox: `0 0 ${W} ${svgH}`,
+          class: "w-full h-auto block min-w-[640px]"
+        });
+
+        const staffTop = topOffset;
+        const staffBottom = staffTop + staffHeight;
+
+        // 1. Section Rehearsal Mark (if first system of section)
+        if (hasMark) {
+          const markText = bars[0].sectionMark;
+          const boxW = Math.max(28, markText.length * 10 + 14);
+          svg.appendChild(el("rect", {
+            x: leftMargin,
+            y: 4,
+            width: boxW,
+            height: 20,
+            rx: 3,
+            class: "rehearsal-box"
+          }));
+          svg.appendChild(el("text", {
+            x: leftMargin + boxW / 2,
+            y: 18,
+            "text-anchor": "middle",
+            "font-size": "12",
+            class: "rehearsal-text"
+          }, markText));
+
+          if (bars[0].sectionSubtitle) {
+            svg.appendChild(el("text", {
+              x: leftMargin + boxW + 8,
+              y: 18,
+              class: "section-note"
+            }, bars[0].sectionSubtitle));
+          }
+        }
+
+        // 2. Five Staff Lines
+        for (let l = 0; l < 5; l++) {
+          const y = staffTop + l * sp;
+          svg.appendChild(el("line", {
+            x1: leftMargin,
+            y1: y,
+            x2: W - rightMargin,
+            y2: y,
+            class: "staff-line"
+          }));
+        }
+
+        // Left initial barline
+        svg.appendChild(el("line", {
+          x1: leftMargin,
+          y1: staffTop,
+          x2: leftMargin,
+          y2: staffBottom,
+          class: "bar-line"
+        }));
+
+        // Bar number
+        svg.appendChild(el("text", {
+          x: leftMargin + 2,
+          y: staffTop - 5,
+          class: "bar-num"
+        }, String(bars[0].barNum)));
+
+        // 3. Treble Clef
+        svg.appendChild(el("text", {
+          x: leftMargin + 4,
+          y: staffTop + 36,
+          "font-size": "48",
+          class: "clef-text"
+        }, "𝄞"));
+
+        // 4. Key Signature
+        let cursorX = drawKeySignature(svg, leftMargin + 36, staffTop, sp, keyInfo);
+
+        // 5. Time Signature (4/4 on first system)
+        if (sysIdx === 0) {
+          svg.appendChild(el("text", {
+            x: cursorX + 4,
+            y: staffTop + 18,
+            "font-size": "22",
+            class: "timesig-text"
+          }, "4"));
+          svg.appendChild(el("text", {
+            x: cursorX + 4,
+            y: staffTop + 37,
+            "font-size": "22",
+            class: "timesig-text"
+          }, "4"));
+          cursorX += 24;
+        } else {
+          cursorX += 6;
+        }
+
+        // 6. Bars
+        const totalBarsW = (W - rightMargin) - cursorX;
+        const barW = totalBarsW / bars.length;
+
+        bars.forEach((bar, bIdx) => {
+          const bx = cursorX + bIdx * barW;
+          const bxEnd = bx + barW;
+
+          // Repeat Start Sign
+          if (bar.repeatStart) {
+            const rx = bx + 2;
+            svg.appendChild(el("line", { x1: rx, y1: staffTop, x2: rx, y2: staffBottom, class: "bar-line-thick" }));
+            svg.appendChild(el("line", { x1: rx + 5.5, y1: staffTop, x2: rx + 5.5, y2: staffBottom, class: "bar-line" }));
+            svg.appendChild(el("circle", { cx: rx + 10, cy: staffTop + 1.5 * sp, r: 2, fill: "#111827" }));
+            svg.appendChild(el("circle", { cx: rx + 10, cy: staffTop + 2.5 * sp, r: 2, fill: "#111827" }));
+          }
+
+          // Chord Symbols above staff
+          const padL = bar.repeatStart ? 20 : 12;
+          const padR = bar.repeatEnd ? 18 : 10;
+          const usableW = barW - padL - padR;
+
+          bar.chords.forEach((ch) => {
+            const cx = bx + padL + (ch.beat / 4) * usableW;
+            const label = transposeChord(ch.symbol, semitones, keyInfo.useFlat);
+            svg.appendChild(el("text", {
+              x: cx,
+              y: staffTop - 12,
+              "font-size": label.length >= 6 ? "14.5" : "16",
+              class: "chord-text"
+            }, label));
+          });
+
+          // Rhythm Notation inside staff
+          if (bar.nc) {
+            // Whole rest symbol for N.C. pickup bar
+            const rx = bx + barW / 2;
+            svg.appendChild(el("rect", {
+              x: rx - 7,
+              y: staffTop + sp,
+              width: 14,
+              height: 5,
+              fill: "#111827"
+            }));
+            if (bar.cue) {
+              svg.appendChild(el("text", {
+                x: rx,
+                y: staffBottom + 15,
+                "text-anchor": "middle",
+                class: "section-note"
+              }, bar.cue));
+            }
+          } else if (bar.finalBar) {
+            drawWholeSlash(svg, bx + barW * 0.45, staffTop, sp, bar.fermata);
+          } else if (rhythmMode === "8beat") {
+            draw8BeatBar(svg, bx + (bar.repeatStart ? 10 : 0), barW - (bar.repeatStart ? 10 : 0) - (bar.repeatEnd ? 10 : 0), staffTop, sp);
+          } else {
+            // Standard 4-beat slash notation
+            for (let beat = 0; beat < 4; beat++) {
+              const sx = bx + padL + (beat + 0.35) * (usableW / 4);
+              drawSlash(svg, sx, staffTop, sp);
+            }
+          }
+
+          // Right Barline (Final, Repeat End, Double, or Normal)
+          if (bar.finalBar) {
+            svg.appendChild(el("line", { x1: bxEnd - 6, y1: staffTop, x2: bxEnd - 6, y2: staffBottom, class: "bar-line" }));
+            svg.appendChild(el("line", { x1: bxEnd - 1.5, y1: staffTop, x2: bxEnd - 1.5, y2: staffBottom, class: "bar-line-thick" }));
+          } else if (bar.repeatEnd) {
+            svg.appendChild(el("circle", { cx: bxEnd - 11, cy: staffTop + 1.5 * sp, r: 2, fill: "#111827" }));
+            svg.appendChild(el("circle", { cx: bxEnd - 11, cy: staffTop + 2.5 * sp, r: 2, fill: "#111827" }));
+            svg.appendChild(el("line", { x1: bxEnd - 6.5, y1: staffTop, x2: bxEnd - 6.5, y2: staffBottom, class: "bar-line" }));
+            svg.appendChild(el("line", { x1: bxEnd - 1.5, y1: staffTop, x2: bxEnd - 1.5, y2: staffBottom, class: "bar-line-thick" }));
+            if (bar.repeatLabel) {
+              svg.appendChild(el("text", {
+                x: bxEnd - 6,
+                y: staffTop - 12,
+                "text-anchor": "end",
+                "font-size": "13",
+                "font-weight": "700",
+                fill: "#b91c1c"
+              }, bar.repeatLabel));
+            }
+          } else if (bar.doubleBar) {
+            svg.appendChild(el("line", { x1: bxEnd - 4.5, y1: staffTop, x2: bxEnd - 4.5, y2: staffBottom, class: "bar-line" }));
+            svg.appendChild(el("line", { x1: bxEnd, y1: staffTop, x2: bxEnd, y2: staffBottom, class: "bar-line" }));
+          } else {
+            svg.appendChild(el("line", { x1: bxEnd, y1: staffTop, x2: bxEnd, y2: staffBottom, class: "bar-line" }));
+          }
+        });
+
+        wrapper.appendChild(svg);
+        root.appendChild(wrapper);
+      });
+    }
+
+    // =========================================================================
+    // 4. Interactive Controls
+    // =========================================================================
+    let currentTranspose = 0;
+    let currentRhythmMode = "slash";
+
+    function updateModeButtons() {
+      const btnSlash = document.getElementById("mode-slash");
+      const btn8 = document.getElementById("mode-8beat");
+      if (currentRhythmMode === "slash") {
+        btnSlash.className = "px-2.5 py-1 font-medium cursor-pointer bg-[var(--primary)] text-[var(--primary-foreground)]";
+        btn8.className = "px-2.5 py-1 font-medium cursor-pointer bg-[var(--background)] text-[var(--foreground)]";
+      } else {
+        btn8.className = "px-2.5 py-1 font-medium cursor-pointer bg-[var(--primary)] text-[var(--primary-foreground)]";
+        btnSlash.className = "px-2.5 py-1 font-medium cursor-pointer bg-[var(--background)] text-[var(--foreground)]";
+      }
+    }
+
+    document.getElementById("btn-down").addEventListener("click", () => {
+      if (currentTranspose > -6) {
+        currentTranspose--;
+        renderScore(currentTranspose, currentRhythmMode);
+      }
+    });
+    document.getElementById("btn-up").addEventListener("click", () => {
+      if (currentTranspose < 6) {
+        currentTranspose++;
+        renderScore(currentTranspose, currentRhythmMode);
+      }
+    });
+    document.getElementById("btn-reset").addEventListener("click", () => {
+      currentTranspose = 0;
+      renderScore(currentTranspose, currentRhythmMode);
+    });
+    document.getElementById("mode-slash").addEventListener("click", () => {
+      currentRhythmMode = "slash";
+      updateModeButtons();
+      renderScore(currentTranspose, currentRhythmMode);
+    });
+    document.getElementById("mode-8beat").addEventListener("click", () => {
+      currentRhythmMode = "8beat";
+      updateModeButtons();
+      renderScore(currentTranspose, currentRhythmMode);
+    });
+    document.getElementById("btn-print").addEventListener("click", () => {
+      window.print();
+    });
+
+    // Initial render
+    renderScore(currentTranspose, currentRhythmMode);
+  </script>
+</body>
+</html>
