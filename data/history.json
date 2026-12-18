@@ -1,6 +1,19 @@
 {
   "songs": [
     {
+      "date": "2026-12-18",
+      "slug": "ben_e_king_stand_by_me",
+      "title": "Stand By Me",
+      "artist": "Ben E. King",
+      "key": "A Major (Capo 2 / Play G)",
+      "capo": "Capo 2 (Play G)",
+      "bpm": 118,
+      "practice_point": "永遠の定番4コード循環（G-Em-C-D）とミュートを交えた右手のグルーヴ練習",
+      "html": "sheets/2026-12-18_ben_e_king_stand_by_me.html",
+      "pdf": "sheets/2026-12-18_ben_e_king_stand_by_me.pdf",
+      "auto_generated": true
+    },
+    {
       "date": "2026-12-17",
       "slug": "beatles_let_it_be",
       "title": "Let It Be",
