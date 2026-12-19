@@ -1,6 +1,19 @@
 {
   "songs": [
     {
+      "date": "2026-12-19",
+      "slug": "spitz_sora_mo_toberu_hazu",
+      "title": "空も飛べるはず",
+      "artist": "スピッツ",
+      "key": "C Major",
+      "capo": "Capo 0 (Open)",
+      "bpm": 75,
+      "practice_point": "アルペジオの入門に最適なゆったりテンポと、C-G-Am-Em-Fの基本コードワーク",
+      "html": "sheets/2026-12-19_spitz_sora_mo_toberu_hazu.html",
+      "pdf": "sheets/2026-12-19_spitz_sora_mo_toberu_hazu.pdf",
+      "auto_generated": true
+    },
+    {
       "date": "2026-12-18",
       "slug": "ben_e_king_stand_by_me",
       "title": "Stand By Me",
