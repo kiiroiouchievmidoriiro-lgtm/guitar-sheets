@@ -1,6 +1,19 @@
 {
   "songs": [
     {
+      "date": "2026-12-20",
+      "slug": "bob_dylan_knockin_on_heavens_door",
+      "title": "Knockin' on Heaven's Door",
+      "artist": "Bob Dylan",
+      "key": "G Major",
+      "capo": "Capo 0 (Open)",
+      "bpm": 69,
+      "practice_point": "初心者〜中級者の必須4コード（G-D-Am7 / G-D-C）とダイナミクス表現の練習",
+      "html": "sheets/2026-12-20_bob_dylan_knockin_on_heavens_door.html",
+      "pdf": "sheets/2026-12-20_bob_dylan_knockin_on_heavens_door.pdf",
+      "auto_generated": true
+    },
+    {
       "date": "2026-12-19",
       "slug": "spitz_sora_mo_toberu_hazu",
       "title": "空も飛べるはず",
