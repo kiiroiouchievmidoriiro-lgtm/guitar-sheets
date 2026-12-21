@@ -1,6 +1,19 @@
 {
   "songs": [
     {
+      "date": "2026-12-21",
+      "slug": "john_denver_country_roads",
+      "title": "Take Me Home, Country Roads",
+      "artist": "John Denver",
+      "key": "A Major (Capo 2 / Play G)",
+      "capo": "Capo 2 (Play G)",
+      "bpm": 82,
+      "practice_point": "カントリー調の軽快な8ビートストロークと、BridgeのFコードを含む展開練習",
+      "html": "sheets/2026-12-21_john_denver_country_roads.html",
+      "pdf": "sheets/2026-12-21_john_denver_country_roads.pdf",
+      "auto_generated": true
+    },
+    {
       "date": "2026-12-20",
       "slug": "bob_dylan_knockin_on_heavens_door",
       "title": "Knockin' on Heaven's Door",
