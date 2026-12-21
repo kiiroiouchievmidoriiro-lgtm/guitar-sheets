@@ -79,9 +79,17 @@
       .sheet-paper {
         box-shadow: none !important;
         border: none !important;
-        padding: 8mm 10mm !important;
+        padding: 5mm 10mm !important;
         max-width: 100% !important;
         margin: 0 !important;
+      }
+      .sheet-header-print {
+        padding-bottom: 8px !important;
+        margin-bottom: 10px !important;
+      }
+      .sheet-footer-print {
+        margin-top: 10px !important;
+        padding-top: 8px !important;
       }
       .system-block {
         break-inside: avoid;
@@ -126,7 +134,7 @@
     <!-- Printable Sheet Paper -->
     <main class="sheet-paper rounded-xl border border-gray-200 px-4 sm:px-8 py-6 sm:py-8">
       <!-- Sheet Header -->
-      <header class="border-b-2 border-gray-900 pb-4 mb-6 flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+      <header class="sheet-header-print border-b-2 border-gray-900 pb-4 mb-6 flex flex-col sm:flex-row sm:items-end justify-between gap-2">
         <div>
           <p class="text-xs tracking-widest uppercase text-gray-500 font-semibold">Chord Chart / Rhythm Sheet</p>
           <h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-gray-900 mt-0.5">栄光の架橋</h1>
@@ -143,7 +151,7 @@
       <div id="score-root" class="space-y-2 overflow-x-auto"></div>
 
       <!-- Footer -->
-      <footer class="mt-8 pt-4 border-t border-gray-200 flex flex-col sm:flex-row justify-between gap-2 text-xs text-gray-500">
+      <footer class="sheet-footer-print mt-8 pt-4 border-t border-gray-200 flex flex-col sm:flex-row justify-between gap-2 text-xs text-gray-500">
         <div>※ スラッシュ記号（/）は4/4拍子の各拍を表します。ギター弾き語りは「Capo 4 (C)」ボタンで簡単フォーム表記に切替できます。</div>
         <div class="font-mono shrink-0">Eikou no Kakehashi — Rhythm &amp; Chord Chart</div>
       </footer>
@@ -173,35 +181,25 @@
         mark: "A",
         subtitle: "Verse 1",
         bars: [
-          { chords: [{ beat: 0, symbol: "E" }] },
-          { chords: [{ beat: 0, symbol: "G#m7" }, { beat: 2, symbol: "A" }] },
-          { chords: [{ beat: 0, symbol: "B" }] },
-          { chords: [{ beat: 0, symbol: "E" }, { beat: 2, symbol: "B" }] },
-          { chords: [{ beat: 0, symbol: "C#m" }, { beat: 2, symbol: "G#m7" }] },
-          { chords: [{ beat: 0, symbol: "A" }, { beat: 2, symbol: "B" }] },
-          { chords: [{ beat: 0, symbol: "E" }] },
-          { chords: [{ beat: 0, symbol: "E" }] },
-          { chords: [{ beat: 0, symbol: "G#m7" }] },
-          { chords: [{ beat: 0, symbol: "A" }] },
-          { chords: [{ beat: 0, symbol: "B" }] },
-          { chords: [{ beat: 0, symbol: "E" }, { beat: 2, symbol: "B" }] },
-          { chords: [{ beat: 0, symbol: "C#m" }] },
-          { chords: [{ beat: 0, symbol: "G#m7" }] },
-          { chords: [{ beat: 0, symbol: "A" }, { beat: 2, symbol: "B" }] },
-          { chords: [{ beat: 0, symbol: "E" }, { beat: 2, symbol: "B" }], doubleBar: true }
+          { chords: [{ beat: 0, symbol: "E" }, { beat: 2, symbol: "G#m7" }] },
+          { chords: [{ beat: 0, symbol: "A" }, { beat: 1, symbol: "B" }, { beat: 2, symbol: "E" }] },
+          { chords: [{ beat: 0, symbol: "E" }, { beat: 1, symbol: "B" }, { beat: 2, symbol: "C#m" }, { beat: 3, symbol: "G#m7" }] },
+          { chords: [{ beat: 0, symbol: "A" }, { beat: 1, symbol: "B" }, { beat: 2, symbol: "E" }] },
+          { chords: [{ beat: 0, symbol: "E" }, { beat: 2, symbol: "G#m7" }] },
+          { chords: [{ beat: 0, symbol: "A" }, { beat: 1, symbol: "B" }, { beat: 2, symbol: "E" }] },
+          { chords: [{ beat: 0, symbol: "E" }, { beat: 1, symbol: "B" }, { beat: 2, symbol: "C#m" }, { beat: 3, symbol: "G#m7" }] },
+          { chords: [{ beat: 0, symbol: "A" }, { beat: 1, symbol: "B" }, { beat: 2, symbol: "E" }], doubleBar: true }
         ]
       },
       {
         mark: "B",
         subtitle: "Pre-Chorus 1",
         bars: [
-          { chords: [{ beat: 0, symbol: "C#m" }] },
-          { chords: [{ beat: 0, symbol: "G#m7" }] },
+          { chords: [{ beat: 0, symbol: "C#m" }, { beat: 2, symbol: "G#m7" }] },
           { chords: [{ beat: 0, symbol: "A" }, { beat: 2, symbol: "B" }] },
           { chords: [{ beat: 0, symbol: "E" }, { beat: 2, symbol: "B" }] },
           { chords: [{ beat: 0, symbol: "C#m" }, { beat: 2, symbol: "G#m7" }] },
-          { chords: [{ beat: 0, symbol: "A" }] },
-          { chords: [{ beat: 0, symbol: "F#7" }] },
+          { chords: [{ beat: 0, symbol: "A" }, { beat: 2, symbol: "F#7" }] },
           { chords: [{ beat: 0, symbol: "B" }, { beat: 2, symbol: "G#7" }], doubleBar: true }
         ]
       },
@@ -210,12 +208,11 @@
         subtitle: "Chorus 1",
         bars: [
           { chords: [{ beat: 0, symbol: "A" }, { beat: 2, symbol: "B" }] },
-          { chords: [{ beat: 0, symbol: "E" }, { beat: 2, symbol: "B" }] },
+          { chords: [{ beat: 0, symbol: "E" }] },
           { chords: [{ beat: 0, symbol: "A" }, { beat: 2, symbol: "B" }] },
           { chords: [{ beat: 0, symbol: "E" }, { beat: 2, symbol: "G#7" }] },
           { chords: [{ beat: 0, symbol: "A" }, { beat: 2, symbol: "B" }] },
-          { chords: [{ beat: 0, symbol: "E" }, { beat: 2, symbol: "B" }] },
-          { chords: [{ beat: 0, symbol: "C#m" }, { beat: 2, symbol: "B" }] },
+          { chords: [{ beat: 0, symbol: "E" }, { beat: 1, symbol: "B" }, { beat: 2, symbol: "C#m" }, { beat: 3, symbol: "B" }] },
           { chords: [{ beat: 0, symbol: "A" }, { beat: 2, symbol: "B" }] },
           { chords: [{ beat: 0, symbol: "A" }], doubleBar: true }
         ]
@@ -224,27 +221,21 @@
         mark: "A'",
         subtitle: "Verse 2",
         bars: [
-          { chords: [{ beat: 0, symbol: "E" }] },
-          { chords: [{ beat: 0, symbol: "G#m7" }] },
-          { chords: [{ beat: 0, symbol: "A" }, { beat: 2, symbol: "B" }] },
-          { chords: [{ beat: 0, symbol: "E" }, { beat: 2, symbol: "B" }] },
-          { chords: [{ beat: 0, symbol: "C#m" }] },
-          { chords: [{ beat: 0, symbol: "G#m7" }] },
-          { chords: [{ beat: 0, symbol: "A" }, { beat: 2, symbol: "B" }] },
-          { chords: [{ beat: 0, symbol: "E" }, { beat: 2, symbol: "B" }] },
-          { chords: [{ beat: 0, symbol: "C#m" }] },
-          { chords: [{ beat: 0, symbol: "G#m7" }] },
-          { chords: [{ beat: 0, symbol: "A" }, { beat: 2, symbol: "B" }] },
-          { chords: [{ beat: 0, symbol: "E" }, { beat: 2, symbol: "B" }], doubleBar: true }
+          { chords: [{ beat: 0, symbol: "E" }, { beat: 2, symbol: "G#m7" }] },
+          { chords: [{ beat: 0, symbol: "A" }, { beat: 1, symbol: "B" }, { beat: 2, symbol: "E" }] },
+          { chords: [{ beat: 0, symbol: "E" }, { beat: 1, symbol: "B" }, { beat: 2, symbol: "C#m" }, { beat: 3, symbol: "G#m7" }] },
+          { chords: [{ beat: 0, symbol: "A" }, { beat: 1, symbol: "B" }, { beat: 2, symbol: "E" }], doubleBar: true }
         ]
       },
       {
         mark: "B'",
         subtitle: "Pre-Chorus 2",
         bars: [
-          { chords: [{ beat: 0, symbol: "C#m" }] },
-          { chords: [{ beat: 0, symbol: "G#m7" }, { beat: 2, symbol: "A" }] },
-          { chords: [{ beat: 0, symbol: "F#7" }] },
+          { chords: [{ beat: 0, symbol: "C#m" }, { beat: 2, symbol: "G#m7" }] },
+          { chords: [{ beat: 0, symbol: "A" }, { beat: 2, symbol: "B" }] },
+          { chords: [{ beat: 0, symbol: "E" }, { beat: 2, symbol: "B" }] },
+          { chords: [{ beat: 0, symbol: "C#m" }, { beat: 2, symbol: "G#m7" }] },
+          { chords: [{ beat: 0, symbol: "A" }, { beat: 2, symbol: "F#7" }] },
           { chords: [{ beat: 0, symbol: "B" }, { beat: 2, symbol: "G#7" }], doubleBar: true }
         ]
       },
@@ -253,12 +244,11 @@
         subtitle: "Chorus 2",
         bars: [
           { chords: [{ beat: 0, symbol: "A" }, { beat: 2, symbol: "B" }] },
-          { chords: [{ beat: 0, symbol: "E" }, { beat: 2, symbol: "B" }] },
+          { chords: [{ beat: 0, symbol: "E" }] },
           { chords: [{ beat: 0, symbol: "A" }, { beat: 2, symbol: "B" }] },
           { chords: [{ beat: 0, symbol: "E" }, { beat: 2, symbol: "G#7" }] },
           { chords: [{ beat: 0, symbol: "A" }, { beat: 2, symbol: "B" }] },
-          { chords: [{ beat: 0, symbol: "E" }, { beat: 2, symbol: "B" }] },
-          { chords: [{ beat: 0, symbol: "C#m" }, { beat: 2, symbol: "B" }] },
+          { chords: [{ beat: 0, symbol: "E" }, { beat: 1, symbol: "B" }, { beat: 2, symbol: "C#m" }, { beat: 3, symbol: "B" }] },
           { chords: [{ beat: 0, symbol: "A" }, { beat: 2, symbol: "B" }] },
           { chords: [{ beat: 0, symbol: "E" }, { beat: 2, symbol: "B" }], doubleBar: true }
         ]
@@ -281,13 +271,10 @@
         mark: "D",
         subtitle: "Bridge (Quiet Build)",
         bars: [
-          { chords: [{ beat: 0, symbol: "E" }] },
-          { chords: [{ beat: 0, symbol: "G#m7" }, { beat: 2, symbol: "A" }] },
-          { chords: [{ beat: 0, symbol: "B" }] },
-          { chords: [{ beat: 0, symbol: "E" }, { beat: 2, symbol: "B" }] },
-          { chords: [{ beat: 0, symbol: "C#m" }, { beat: 2, symbol: "G#m7" }] },
-          { chords: [{ beat: 0, symbol: "A" }, { beat: 2, symbol: "B" }] },
-          { chords: [{ beat: 0, symbol: "E" }] },
+          { chords: [{ beat: 0, symbol: "E" }, { beat: 2, symbol: "G#m7" }] },
+          { chords: [{ beat: 0, symbol: "A" }, { beat: 1, symbol: "B" }, { beat: 2, symbol: "E" }] },
+          { chords: [{ beat: 0, symbol: "E" }, { beat: 1, symbol: "B" }, { beat: 2, symbol: "C#m" }, { beat: 3, symbol: "G#m7" }] },
+          { chords: [{ beat: 0, symbol: "A" }, { beat: 1, symbol: "B" }, { beat: 2, symbol: "E" }] },
           { chords: [{ beat: 0, symbol: "G#7" }], fermata: true, sustain: true, doubleBar: true }
         ]
       },
@@ -296,19 +283,17 @@
         subtitle: "Final Chorus & Tag",
         bars: [
           { chords: [{ beat: 0, symbol: "A" }, { beat: 2, symbol: "B" }] },
-          { chords: [{ beat: 0, symbol: "E" }, { beat: 2, symbol: "B" }] },
+          { chords: [{ beat: 0, symbol: "E" }] },
           { chords: [{ beat: 0, symbol: "A" }, { beat: 2, symbol: "B" }] },
           { chords: [{ beat: 0, symbol: "E" }, { beat: 2, symbol: "G#7" }] },
           { chords: [{ beat: 0, symbol: "A" }, { beat: 2, symbol: "B" }] },
-          { chords: [{ beat: 0, symbol: "E" }, { beat: 2, symbol: "B" }] },
-          { chords: [{ beat: 0, symbol: "C#m" }, { beat: 2, symbol: "B" }] },
+          { chords: [{ beat: 0, symbol: "E" }, { beat: 1, symbol: "B" }, { beat: 2, symbol: "C#m" }, { beat: 3, symbol: "B" }] },
           { chords: [{ beat: 0, symbol: "A" }, { beat: 2, symbol: "B" }] },
           { chords: [{ beat: 0, symbol: "C#m" }] },
           { chords: [{ beat: 0, symbol: "A" }, { beat: 2, symbol: "B" }] },
           { chords: [{ beat: 0, symbol: "C#m" }, { beat: 2, symbol: "B" }] },
           { chords: [{ beat: 0, symbol: "F#7" }] },
-          { chords: [{ beat: 0, symbol: "A" }] },
-          { chords: [{ beat: 0, symbol: "B" }], doubleBar: true }
+          { chords: [{ beat: 0, symbol: "A" }, { beat: 2, symbol: "B" }], doubleBar: true }
         ]
       },
       {
@@ -540,8 +525,8 @@
 
       systems.forEach((bars, sysIdx) => {
         const hasMark = Boolean(bars[0].sectionMark);
-        const topOffset = hasMark ? 58 : 42;
-        const svgH = topOffset + staffHeight + 22;
+        const topOffset = hasMark ? 52 : 36;
+        const svgH = topOffset + staffHeight + 14;
 
         const wrapper = document.createElement("div");
         wrapper.className = "system-block w-full";
@@ -655,10 +640,11 @@
           bar.chords.forEach((ch) => {
             const cx = bx + padL + (ch.beat / 4) * usableW;
             const label = transposeChord(ch.symbol, semitones, keyInfo.useFlat);
+            const fontSize = (bar.chords.length >= 4 || label.length >= 6) ? "12.5" : (bar.chords.length >= 3 ? "13.5" : "15.5");
             svg.appendChild(el("text", {
               x: cx,
               y: staffTop - 12,
-              "font-size": label.length >= 6 ? "14" : "15.5",
+              "font-size": fontSize,
               class: "chord-text"
             }, label));
           });
