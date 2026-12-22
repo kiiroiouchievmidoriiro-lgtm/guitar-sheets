@@ -1,6 +1,19 @@
 {
   "songs": [
     {
+      "date": "2026-12-22",
+      "slug": "oasis_wonderwall",
+      "title": "Wonderwall",
+      "artist": "Oasis",
+      "key": "F#m / A Major (Capo 2 / Play Em7)",
+      "capo": "Capo 2 (Play Em7-G-Dsus4-A7sus4)",
+      "bpm": 87,
+      "practice_point": "小指・薬指を1〜2弦3フレットに固定したまま弾く定番の浮遊コードワークと16ビートストローク",
+      "html": "sheets/2026-12-22_oasis_wonderwall.html",
+      "pdf": "sheets/2026-12-22_oasis_wonderwall.pdf",
+      "auto_generated": true
+    },
+    {
       "date": "2026-12-21",
       "slug": "john_denver_country_roads",
       "title": "Take Me Home, Country Roads",
