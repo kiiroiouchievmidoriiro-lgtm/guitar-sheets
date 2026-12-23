@@ -1,6 +1,19 @@
 {
   "songs": [
     {
+      "date": "2026-12-23",
+      "slug": "eric_clapton_wonderful_tonight",
+      "title": "Wonderful Tonight",
+      "artist": "Eric Clapton",
+      "key": "G Major",
+      "capo": "Capo 0 (Open)",
+      "bpm": 95,
+      "practice_point": "G-D/F#-C-Dの定番ベース下降進行と、ゆったりしたバラードの表現力",
+      "html": "sheets/2026-12-23_eric_clapton_wonderful_tonight.html",
+      "pdf": "sheets/2026-12-23_eric_clapton_wonderful_tonight.pdf",
+      "auto_generated": true
+    },
+    {
       "date": "2026-12-22",
       "slug": "oasis_wonderwall",
       "title": "Wonderwall",
