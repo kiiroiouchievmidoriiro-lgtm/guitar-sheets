@@ -1,6 +1,19 @@
 {
   "songs": [
     {
+      "date": "2026-12-24",
+      "slug": "ccr_have_you_ever_seen_the_rain",
+      "title": "Have You Ever Seen the Rain",
+      "artist": "Creedence Clearwater Revival",
+      "key": "C Major",
+      "capo": "Capo 0 (Open)",
+      "bpm": 116,
+      "practice_point": "C-G-F-Amの開放的なアメリカンロック8ビートと、サビ前のベース下降（C-C/B-Am-Am/G）",
+      "html": "sheets/2026-12-24_ccr_have_you_ever_seen_the_rain.html",
+      "pdf": "sheets/2026-12-24_ccr_have_you_ever_seen_the_rain.pdf",
+      "auto_generated": true
+    },
+    {
       "date": "2026-12-23",
       "slug": "eric_clapton_wonderful_tonight",
       "title": "Wonderful Tonight",
