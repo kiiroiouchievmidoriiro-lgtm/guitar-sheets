@@ -1,6 +1,19 @@
 {
   "songs": [
     {
+      "date": "2026-12-25",
+      "slug": "john_lennon_imagine",
+      "title": "Imagine",
+      "artist": "John Lennon",
+      "key": "C Major",
+      "capo": "Capo 0 (Open)",
+      "bpm": 76,
+      "practice_point": "Cmaj7とFの美しい響き、ChorusのF-G-C-E7循環コードの練習",
+      "html": "sheets/2026-12-25_john_lennon_imagine.html",
+      "pdf": "sheets/2026-12-25_john_lennon_imagine.pdf",
+      "auto_generated": true
+    },
+    {
       "date": "2026-12-24",
       "slug": "ccr_have_you_ever_seen_the_rain",
       "title": "Have You Ever Seen the Rain",
