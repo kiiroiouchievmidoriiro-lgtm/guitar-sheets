@@ -1,6 +1,19 @@
 {
   "songs": [
     {
+      "date": "2026-12-26",
+      "slug": "green_day_good_riddance",
+      "title": "Good Riddance (Time of Your Life)",
+      "artist": "Green Day",
+      "key": "G Major",
+      "capo": "Capo 0 (Open)",
+      "bpm": 95,
+      "practice_point": "G-Cadd9-Dのアルペジオから力強いアコギストロークへのダイナミクス切替",
+      "html": "sheets/2026-12-26_green_day_good_riddance.html",
+      "pdf": "sheets/2026-12-26_green_day_good_riddance.pdf",
+      "auto_generated": true
+    },
+    {
       "date": "2026-12-25",
       "slug": "john_lennon_imagine",
       "title": "Imagine",
