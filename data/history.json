@@ -1,6 +1,19 @@
 {
   "songs": [
     {
+      "date": "2026-12-27",
+      "slug": "elvis_cant_help_falling_in_love",
+      "title": "Can't Help Falling in Love",
+      "artist": "Elvis Presley",
+      "key": "D Major (Capo 2 / Play C)",
+      "capo": "Capo 2 (Play C)",
+      "bpm": 67,
+      "practice_point": "Capo 2での美しいアルペジオ練習と、BridgeのEm-B7切替",
+      "html": "sheets/2026-12-27_elvis_cant_help_falling_in_love.html",
+      "pdf": "sheets/2026-12-27_elvis_cant_help_falling_in_love.pdf",
+      "auto_generated": true
+    },
+    {
       "date": "2026-12-26",
       "slug": "green_day_good_riddance",
       "title": "Good Riddance (Time of Your Life)",
