@@ -1,6 +1,19 @@
 {
   "songs": [
     {
+      "date": "2026-12-28",
+      "slug": "eagles_hotel_california",
+      "title": "Hotel California",
+      "artist": "Eagles",
+      "key": "Bm / D Major (Capo 2 / Play Am)",
+      "capo": "Capo 2 (Play Am)",
+      "bpm": 74,
+      "practice_point": "ロック史に残る8小節マイナー下降進行（Bm-F#-A-E-G-D-Em-F#）のアルペジオ",
+      "html": "sheets/2026-12-28_eagles_hotel_california.html",
+      "pdf": "sheets/2026-12-28_eagles_hotel_california.pdf",
+      "auto_generated": true
+    },
+    {
       "date": "2026-12-27",
       "slug": "elvis_cant_help_falling_in_love",
       "title": "Can't Help Falling in Love",
