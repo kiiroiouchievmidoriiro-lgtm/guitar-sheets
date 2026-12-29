@@ -1,6 +1,19 @@
 {
   "songs": [
     {
+      "date": "2026-12-29",
+      "slug": "pink_floyd_wish_you_were_here",
+      "title": "Wish You Were Here",
+      "artist": "Pink Floyd",
+      "key": "G Major",
+      "capo": "Capo 0 (Open)",
+      "bpm": 60,
+      "practice_point": "Em7-G-A7sus4の伝説的アコギリフと、C-D-Am-Gの王道ストローク",
+      "html": "sheets/2026-12-29_pink_floyd_wish_you_were_here.html",
+      "pdf": "sheets/2026-12-29_pink_floyd_wish_you_were_here.pdf",
+      "auto_generated": true
+    },
+    {
       "date": "2026-12-28",
       "slug": "eagles_hotel_california",
       "title": "Hotel California",
