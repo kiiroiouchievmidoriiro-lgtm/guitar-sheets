@@ -1,6 +1,19 @@
 {
   "songs": [
     {
+      "date": "2026-12-30",
+      "slug": "neil_young_heart_of_gold",
+      "title": "Heart of Gold",
+      "artist": "Neil Young",
+      "key": "Em / G Major",
+      "capo": "Capo 0 (Open)",
+      "bpm": 86,
+      "practice_point": "Em-D-Emのベースハンマリングと、Em-C-D-Gの王道フォークストローク",
+      "html": "sheets/2026-12-30_neil_young_heart_of_gold.html",
+      "pdf": "sheets/2026-12-30_neil_young_heart_of_gold.pdf",
+      "auto_generated": true
+    },
+    {
       "date": "2026-12-29",
       "slug": "pink_floyd_wish_you_were_here",
       "title": "Wish You Were Here",
