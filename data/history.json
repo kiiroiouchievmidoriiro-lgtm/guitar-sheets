@@ -1,6 +1,19 @@
 {
   "songs": [
     {
+      "date": "2026-12-31",
+      "slug": "bob_marley_redemption_song",
+      "title": "Redemption Song",
+      "artist": "Bob Marley",
+      "key": "G Major",
+      "capo": "Capo 0 (Open)",
+      "bpm": 116,
+      "practice_point": "単音イントロフレーズと、G-Em-C-G/B-Amの温かみのあるアコギ弾き語り進行",
+      "html": "sheets/2026-12-31_bob_marley_redemption_song.html",
+      "pdf": "sheets/2026-12-31_bob_marley_redemption_song.pdf",
+      "auto_generated": true
+    },
+    {
       "date": "2026-12-30",
       "slug": "neil_young_heart_of_gold",
       "title": "Heart of Gold",
